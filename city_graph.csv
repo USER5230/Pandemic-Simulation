@@ -1,0 +1,2369 @@
+city,neighbor,distance_km
+Muzaffarnagar,Haridwar,68.18973115551722
+Kota,Jaipur,192.92578394199523
+Nizamabad,Nanded,99.00055365240726
+Mangalore,Mysore,206.2179342373517
+Alappuzha,Kottayam,23.912986250423387
+Sirsa,Bathinda,77.75627528635827
+Proddatur,Anantapur,102.573697922762
+Alwar,Sikar,146.65827162588687
+Mathura,Jaipur,194.23233185327692
+Ambattur,Chennai,13.489576154911378
+Panihati,Serampore,7.347069620387121
+Eluru,Machilipatnam,60.299442193382724
+Sri Ganganagar,Amritsar,212.93683734012757
+Jhansi,Orai,107.8317127124576
+Rajahmundry,Srikakulam,266.17106115521943
+Amritsar,Bathinda,157.02985588694867
+Begusarai,Saharsa,69.53962438261205
+Kurnool,Guntakal,102.66340334301763
+Yavatmal,Nanded,144.9836539171448
+Karimnagar,Warangal,71.71830148682118
+Imphal,Malda,584.8380026036274
+Thanjavur,Salem,144.28074746543317
+Kadapa,Proddatur,42.58368345156997
+Dewas,Indore,34.084937992437034
+Dehri,Buxar,75.06190127374933
+Bhiwandi,Kalyan-Dombivli,10.193986410982255
+Hajipur,Arrah,57.151007931986044
+Bettiah,Muzaffarpur,116.22567038903045
+Gorakhpur,Siwan,112.73161722746167
+Navi Mumbai,Pune,103.97392006188068
+Kozhikode,Thrissur,92.96304195712551
+Dindigul,Erode,113.07909620123526
+Baharampur,Naihati,135.65805213852707
+Vijayawada,Narasaraopet,68.18109279220738
+Ghaziabad,Karawal Nagar,15.259501551917092
+Kanpur,Farrukhabad,128.33109335077756
+Junagadh,Bhavnagar,176.87827019842618
+Asansol,Dhanbad,58.48639815670491
+Srikakulam,Visakhapatnam,93.13189516008866
+Visakhapatnam,Bhimavaram,227.42954738016945
+Aurangabad,Dhule,127.06762741132802
+Agartala,Guwahati,264.36366899607833
+Amritsar,Chandigarh,207.70994158755332
+Kota,Ajmer,184.74143233951003
+Kolkata,Rajpur Sonarpur,15.15754319940201
+Lucknow,Fatehpur,103.38462689950377
+South Dumdum,Bidhan Nagar,3.917079569546528
+Tumkur,Madanapalle,153.19624648394395
+Mysore,Coimbatore,149.2923000689435
+Imphal,Agartala,289.7500866808569
+Patna,Darbhanga,99.61197302589498
+Vellore,Chennai,125.1529292688673
+Gaya,Danapur,97.06989543549301
+Nandurbar,Dhule,75.10014153317596
+Panchkula,Ludhiana,98.679988760578
+Chapra,Motihari,98.04099555823763
+Kharagpur,Bally,110.30479217313378
+Tiruchirappalli,Tiruppur,153.0144774801334
+Kamarhati,North Dumdum,5.315852728809154
+Mathura,Firozabad,82.99055785900191
+Mirzapur,Jaunpur,65.88744017780938
+Srinagar,Shimla,400.0850536323734
+Berhampur,Vijayanagaram,197.85793033355176
+Narasaraopet,Suryapet,110.45043353096355
+Nandyal,Proddatur,81.5193624893297
+Nandurbar,Malegaon,96.35421034518761
+Pallavaram,Tiruvottiyur,26.93205239493528
+Vadodara,Nandurbar,149.79778451011424
+Ongole,Tenali,103.4727627887799
+Amaravati,Khammam,90.4108696049301
+Gurgaon,Bhiwani,94.85921291724794
+Prayagraj,Jaunpur,89.77649753341709
+Bhilai,Korba,184.62551206539607
+Mirzapur,Varanasi,48.60151229434917
+Bhiwandi,Ulhasnagar,12.48368563092939
+Bulandshahr,Ghaziabad,51.16318616175904
+Moradabad,Shahjahanpur,153.32527516869095
+Panipat,Loni,77.0236193286008
+Thane,Kalyan-Dombivli,17.344410368593056
+Jalgaon,Bhusawal,21.580629367155485
+Udgir,Osmanabad,110.49722328344468
+Howrah,Bidhan Nagar,9.297903936569988
+Loni,Panipat,77.0236193286008
+Orai,Fatehpur,133.08845656572836
+Uluberia,Howrah,25.64412637475763
+Bokaro,Mango,93.92701729422191
+Junagadh,Veraval,68.13340653957118
+Tirupati,Madanapalle,100.2747338661047
+Vellore,Madanapalle,98.23049859532354
+Jodhpur,Ajmer,162.48956551039382
+Hapur,Amroha,70.10384302911115
+Bijapur,Gadag-Betageri,157.46748304638604
+Mira-Bhayandar,Mumbai,23.958192402702377
+Bhagalpur,Jamalpur,50.581509783171036
+Bhiwani,Sonipat,89.93045930612024
+Solapur,Beed,147.497759510217
+Haridwar,Karnal,116.86644804254595
+Madanapalle,Tirupati,100.2747338661047
+Barasat,Naihati,19.87845796817109
+Barasat,Baranagar,14.369994158842472
+Baranagar,Serampore,12.612673647611793
+Achalpur,Yavatmal,126.81095167082866
+Madurai,Tirunelveli,140.49119544384658
+Bihar Sharif,Hajipur,63.26181364672556
+Bharatpur,Morena,95.23875193710995
+Gadag-Betageri,Davanagere,110.6910609063932
+Agra,Firozabad,39.71218443989183
+Deoghar,Asansol,93.70095826270567
+Morena,Gwalior,36.53438821547505
+Pallavaram,Puducherry,123.01549385432246
+Tiruvottiyur,Pallavaram,26.93205239493528
+Delhi,Faridabad,22.33788191290454
+Hapur,Loni,48.37893094653589
+Wardha,Yavatmal,79.62935131800359
+Bardhaman,Bhatpara,68.67227810718347
+Ludhiana,Patiala,80.99007954597377
+Bardhaman,Asansol,102.33954093888423
+Pallavaram,Chittoor,117.14453888103
+Anantapur,Nandyal,129.8464260678815
+Naihati,Bhatpara,2.4485195315418484
+Hugli-Chuchura,Serampore,17.448676425384186
+Belgaum,Hubli–Dharwad,77.62038723617744
+Proddatur,Dharmavaram,96.14239731095391
+New Delhi,Noida,11.894988662831226
+Orai,Jhansi,107.8317127124576
+South Dumdum,Rajpur Sonarpur,18.975349888896663
+Anantapur,Tadipatri,52.541836549071995
+Bharatpur,Alwar,91.05242955937393
+Kolhapur,Ichalkaranji,25.22409920086904
+Ambattur,Vellore,112.91686907150627
+Rajpur Sonarpur,Baranagar,22.841657659504943
+Amritsar,Jalandhar,76.3614252269585
+Imphal,Gopalpur,578.5414814069796
+Patna,Muzaffarpur,64.00091640816437
+Baharampur,Bardhaman,103.99775344709373
+Madhyamgram,Barasat,3.796711643172557
+Nashik,Badlapur,109.26347205868981
+Meerut,Muzaffarnagar,55.82828654657396
+Ulhasnagar,Bhiwandi,12.48368563092939
+Avadi,Tiruvottiyur,22.658783797168187
+Badlapur,Pune,93.74667359171036
+Tirupati,Kadapa,113.3553091945189
+Vijayanagaram,Visakhapatnam,48.44509627767408
+Vasai-Virar,Kalyan-Dombivli,43.76082450880109
+Berhampur,Bhubaneswar,152.48187044759513
+Dharmavaram,Tumkur,138.45220715173696
+Karnal,Ambala,79.74886992986686
+Machilipatnam,Tadepalligudem,83.22557272342496
+Barasat,Aizawl,447.2635553144647
+Hubli–Dharwad,Mangalore,283.20996218489046
+Ghaziabad,Bulandshahr,51.16318616175904
+Murwara,Bilaspur,236.79707115967253
+Tadepalligudem,Vijayanagaram,246.34539008914842
+Erode,Coimbatore,90.50596824699575
+Miryalaguda,Warangal,122.56440421668626
+Satara,Pune,93.99718614627483
+Meerut,Loni,49.065752985025384
+Bathinda,Jalandhar,135.67917886156934
+Pune,Satara,93.99718614627483
+Khandwa,Ujjain,160.75935614724102
+Howrah,Kolkata,4.390359586923903
+Motihari,Muzaffarpur,75.29058942976098
+Rampur,Amroha,53.14267067634419
+Yamunanagar,Patiala,90.21453367400116
+Machilipatnam,Gudivada,32.54346951265928
+Farrukhabad,Etawah,87.91284433769319
+Visakhapatnam,Berhampur,239.94000054489882
+Dhanbad,Kulti,43.39075477752245
+Erode,Tiruppur,48.472755442208005
+Vijayawada,Machilipatnam,66.61215698524902
+Bahraich,Lucknow,102.73499742571467
+Gopalpur,Bhatpara,32.64209120881934
+Parbhani,Latur,99.47156730200295
+Bathinda,Sri Ganganagar,108.75394932795838
+Murwara,Sagar,176.47349583169154
+Ongole,Kavali,66.21246467287035
+Vellore,Chittoor,33.5118822887131
+Rohtak,Nangloi Jat,52.78039380184127
+North Dumdum,Baranagar,5.274629015674208
+Nagpur,Amravati,138.81779863306338
+Solapur,Kalaburagi,105.0712791454024
+Parbhani,Udgir,103.4601364360075
+Gaya,Sasaram,101.35121594354042
+Mau,Jaunpur,91.1143179921544
+New Delhi,Loni,16.647314968846356
+Rohtak,Kirari Suleman Nagar,51.93874608176716
+Amaravati,Vijayawada,10.949627338396914
+Sri Ganganagar,Bikaner,218.73539169503943
+Madanapalle,Chittoor,74.59187872205274
+Parbhani,Osmanabad,129.23235029005335
+Kadapa,Nellore,125.59555134648652
+Sikar,Bhiwani,160.80982087343418
+Kalaburagi,Bidar,98.11949655155784
+Kalyan-Dombivli,Panvel,26.602537242090953
+Navi Mumbai,Panvel,10.271897907423913
+Moradabad,Bulandshahr,102.05227428771006
+Burhanpur,Ujjain,211.54635796048743
+Mirzapur,Mau,132.96513831868205
+Bathinda,Amritsar,157.02985588694867
+Udgir,Nanded,86.00238052775615
+Baharampur,Imphal,581.0836407259147
+Sambalpur,Bilaspur,200.17237136551938
+Katihar,Raiganj,55.07882740874086
+Kanpur,Fatehpur,74.32390985659656
+Dewas,Ratlam,112.55903045639073
+Khora,Delhi,26.716095313892335
+Suryapet,Ramagundam,181.08501194429786
+Etawah,Farrukhabad,87.91284433769319
+Kavali,Narasaraopet,147.23297403130297
+Firozabad,Bharatpur,93.30218835950316
+Avadi,Ambattur,6.256439759643946
+Danapur,Hajipur,18.435275583764582
+Singrauli,Jaunpur,169.9117083405292
+Nandyal,Raichur,143.20783608781508
+Bhiwani,Kirari Suleman Nagar,91.57078535341832
+Panvel,Navi Mumbai,10.271897907423913
+Bhatpara,Bardhaman,68.67227810718347
+Kakinada,Visakhapatnam,136.63917232067055
+Bidar,Udgir,68.60288385623564
+Gadag-Betageri,Hubli–Dharwad,59.41291411704099
+Yavatmal,Akola,121.6947385752699
+Kalyan-Dombivli,Vasai-Virar,43.76082450880109
+Chennai,Tiruvottiyur,9.03286202762732
+Jaunpur,Mau,91.1143179921544
+Yavatmal,Amravati,82.22226584283028
+Jehanabad,Arrah,49.85989723964716
+Vadodara,Bhavnagar,123.77002621977725
+Mau,Buxar,59.621663060314596
+Tadipatri,Anantapur,52.541836549071995
+Malda,Katihar,80.79091372381718
+Buxar,Dehri,75.06190127374933
+Ambala,Ludhiana,106.52814126197799
+Rewa,Satna,47.31484828620603
+Delhi,Sultan Pur Majra,18.520745397211027
+Bally,Panihati,5.409040815727035
+Davanagere,Bellary,127.8819056724344
+Madanapalle,Kadapa,107.96770004207475
+Jalna,Ahmednagar,147.84853694815286
+Bhagalpur,Begusarai,89.45515161891967
+Sri Ganganagar,Bathinda,108.75394932795838
+Bally,Uluberia,30.958092773167433
+Morena,Bharatpur,95.23875193710995
+Adoni,Guntakal,51.81559665008085
+Agartala,Gopalpur,290.07412628976834
+Vadodara,Ahmedabad,103.0275127121857
+Dehri,Jehanabad,87.81056948055515
+Siwan,Chapra,60.74509094990279
+Dehri,Chapra,111.74929193214915
+Bhilai,Nagpur,238.50232779646947
+Ulhasnagar,Vasai-Virar,46.05641934148988
+Agartala,Baharampur,310.01521341070736
+Dharmavaram,Bellary,114.03954486554476
+Ahmednagar,Satara,172.6091348663451
+Loni,Noida,20.39205675830105
+Mango,Jamshedpur,5.104867537596703
+Amritsar,Ludhiana,124.44941958834187
+Ozhukarai,Avadi,136.0306617022142
+Ozhukarai,Pallavaram,122.53524538874163
+Bhubaneswar,Sambalpur,235.69396954658205
+Kolkata,Bidhan Nagar,5.318623260830901
+Bahraich,Raebareli,154.30693041868616
+Saharsa,Purnia,88.40604088662958
+Kirari Suleman Nagar,Bhiwani,91.57078535341832
+Amaravati,Ongole,122.62616454149038
+Chennai,Ambattur,13.489576154911378
+Tadipatri,Bellary,120.14208988419276
+Amroha,Bulandshahr,81.8175050524167
+Raebareli,Kanpur,93.9578654403041
+Korba,Durg,193.74415949584818
+Yamunanagar,Ambala,55.99114413260983
+Jalna,Aurangabad,59.3933699680215
+Noida,Delhi,9.848823883073331
+Mathura,Bharatpur,35.82921922326971
+Barasat,Panihati,11.76633233165117
+Dindigul,Thanjavur,138.62711233744935
+Kulti,Jamshedpur,124.47268724240017
+Nangloi Jat,Sonipat,34.37662769737695
+Karawal Nagar,Nangloi Jat,21.038664638154753
+Ratlam,Khandwa,215.6698843957294
+Kollam,Alappuzha,73.32427229228506
+Ranchi,Gaya,157.93906174566052
+Jamalpur,Deoghar,93.38477737182173
+Tirunelveli,Madurai,140.49119544384658
+Gurgaon,Delhi,26.053546865236825
+Udgir,Kalaburagi,122.62876727104249
+Firozabad,Mathura,82.99055785900191
+Ongole,Guntur,97.89818349120685
+Dharmavaram,Bengaluru,161.95049564892113
+Ambarnath,Ulhasnagar,3.972989533195734
+Bhalswa Jahangir Pur,Panipat,74.91544015859031
+Sambhal,Moradabad,35.669489179436184
+Miryalaguda,Vijayawada,117.08165231648816
+Etawah,Shahjahanpur,150.96672724317224
+Vellore,Puducherry,134.02090796985593
+Chandigarh,Amritsar,207.70994158755332
+Nandurbar,Surat,147.23453749104755
+Bally,Serampore,11.11949266445603
+Dehri,Sasaram,15.765540301534909
+Asansol,Kulti,15.29976021646479
+Rampur,Bulandshahr,120.49982513493268
+Guntakal,Raichur,114.5357774632927
+Tiruppur,Thrissur,138.9792333882319
+Adoni,Anantapur,110.69022124229113
+Chandrapur,Hinganghat,84.41556011352868
+Purnia,Raiganj,66.87515566681707
+Bilaspur,Korba,61.743549483206905
+Proddatur,Tadipatri,60.023157300597866
+Gopalpur,Bardhaman,70.20184771693057
+Pali,Bikaner,249.82472430364496
+Bardhaman,Baharampur,103.99775344709373
+Gondia,Jabalpur,191.73546511020604
+Avadi,Chittoor,108.83246112946013
+Jamshedpur,Bhubaneswar,282.7387630691908
+Meerut,Haridwar,115.91943960929578
+Gopalpur,Madhyamgram,49.42710072115438
+Warangal,Hyderabad,136.47303420444445
+Saharsa,Jamalpur,65.2681316075339
+Nangloi Jat,Gurgaon,25.544217278544252
+Adoni,Bellary,69.700446035756
+Eluru,Vijayawada,56.029223942018305
+Jamshedpur,Dhanbad,114.79706990290121
+Panihati,Kamarhati,2.3777017203198683
+Mira-Bhayandar,Ulhasnagar,32.44004909038686
+Bhiwani,Sultan Pur Majra,91.99178936521146
+Chapra,Dehri,111.74929193214915
+South Dumdum,Kamarhati,7.191349632153683
+Mangalore,Davanagere,212.38965972496618
+Buxar,Jaunpur,131.7226586838768
+Pune,Navi Mumbai,103.97392006188068
+Mangalore,Shivamogga,141.66078253014246
+North Dumdum,Kamarhati,5.315852728809154
+Rajpur Sonarpur,Uluberia,32.495047727467075
+Ongole,Narasaraopet,81.16844950191438
+Kolhapur,Hubli–Dharwad,167.83903655390475
+Panipat,Sonipat,44.48729824728315
+Varanasi,Buxar,100.82065938923338
+Junagadh,Gandhidham,176.47375811753398
+Adoni,Kurnool,86.241597180571
+Rajahmundry,Kakinada,50.62791457660083
+Ratlam,Dewas,112.55903045639073
+Howrah,Baranagar,7.864205263528555
+Davanagere,Shivamogga,70.73273734091687
+Ambala,Patiala,38.63541413857873
+Sangli-Miraj & Kupwad,Satara,109.53094468155722
+Kozhikode,Kochi,155.7566584295451
+Pimpri-Chinchwad,Pune,12.199102859007844
+Bettiah,Gorakhpur,109.16064673766226
+Kishanganj,Malda,122.69790258370254
+Gadag-Betageri,Bellary,143.86608190687983
+Ambattur,Chittoor,114.97969437114092
+Bijapur,Sangli-Miraj & Kupwad,121.84684453215583
+Serampore,North Dumdum,13.506856158357554
+Parbhani,Jalna,113.1289168176673
+Gwalior,Morena,36.53438821547505
+Tenali,Machilipatnam,52.352265345915725
+Rajkot,Morvi,58.0198750431626
+Gandhidham,Junagadh,176.47375811753398
+South Dumdum,Kolkata,5.640839506676831
+Raebareli,Prayagraj,106.55116580151753
+Buxar,Chapra,78.89519023332709
+Nashik,Ambarnath,108.10914484644087
+Lucknow,Raebareli,75.40019926734935
+Dhanbad,Mango,110.30317827661555
+Patiala,Jalandhar,133.83138360321493
+Kurnool,Adoni,86.241597180571
+Nagarcoil,Thiruvananthapuram,66.78349878984784
+Hindupur,Anantapur,95.24287664201928
+Jammu,Bathinda,278.09585739274155
+Jaipur,Sikar,102.61871528778121
+Bhind,Shivpuri,169.76044728647983
+Ulhasnagar,Pimpri-Chinchwad,95.76350996641285
+Jalgaon,Aurangabad,127.62616175366108
+Belgaum,Gadag-Betageri,128.919006381118
+Nagarcoil,Alappuzha,189.74443092132765
+Pimpri-Chinchwad,Panvel,83.57032192405069
+Siwan,Bettiah,66.19026395854526
+Malda,Bhagalpur,118.10043597711265
+Gondia,Bhilai,125.83943165790748
+Badlapur,Ulhasnagar,14.104392588199952
+Madhyamgram,North Dumdum,6.087144538112868
+Jaunpur,Buxar,131.7226586838768
+Ambarnath,Bhiwandi,16.168266187961514
+Karimnagar,Hyderabad,138.3095624715045
+Pallavaram,Avadi,16.7830925040507
+Kurnool,Proddatur,131.52091661133764
+Howrah,Kamarhati,10.713415923055893
+Korba,Sambalpur,165.18115024431881
+North Dumdum,Barasat,9.694821905767974
+Haldia,Howrah,63.01558277662319
+Bathinda,Patiala,137.66566874899797
+Asansol,Bardhaman,102.33954093888423
+Gandhinagar,Anand,80.32107390867225
+Bardhaman,Naihati,68.2316590024283
+Fatehpur,Prayagraj,118.38286311919671
+Satna,Rewa,47.31484828620603
+Panchkula,Ambala,36.263977014992854
+Mathura,Bulandshahr,103.1419761422561
+Tadepalligudem,Machilipatnam,83.22557272342496
+Chapra,Patna,46.25286747839778
+Rohtak,Sonipat,44.43752537291199
+Kamarhati,Barasat,12.611690936065973
+Asansol,Bokaro,85.5497855705143
+Kulti,Bokaro,71.5834323923603
+Hubli–Dharwad,Kolhapur,167.83903655390475
+Udgir,Bidar,68.60288385623564
+Mumbai,Panvel,26.455514205049703
+Rourkela,Bokaro,204.43352804650752
+Madanapalle,Bengaluru,117.03422348949707
+Mumbai,Mira-Bhayandar,23.958192402702377
+Srikakulam,Rajahmundry,266.17106115521943
+Agartala,Imphal,289.7500866808569
+Jodhpur,Udaipur,200.31248908459878
+Kavali,Nellore,52.26019060641505
+Tadepalligudem,Visakhapatnam,211.48765784925774
+Kottayam,Coimbatore,163.9615013468543
+Karawal Nagar,Bhalswa Jahangir Pur,11.083671680650063
+Nandurbar,Vadodara,149.79778451011424
+Orai,Etawah,98.17246544999361
+Nagpur,Hinganghat,69.53061445963277
+Tirunelveli,Thiruvananthapuram,92.58622932843757
+Pimpri-Chinchwad,Ambarnath,92.21892831260429
+Jaipur,Mathura,194.23233185327692
+Bhimavaram,Visakhapatnam,227.42954738016945
+Bharatpur,Firozabad,93.30218835950316
+Hindupur,Madanapalle,113.47105785100915
+Gudivada,Amaravati,51.328606217649565
+Munger,Bhagalpur,55.71421133659057
+Bhalswa Jahangir Pur,Delhi,15.367710171610502
+Vijayanagaram,Tadepalligudem,246.34539008914842
+Chennai,Vellore,125.1529292688673
+Srikakulam,Vijayanagaram,56.05171362521196
+Ahmedabad,Gandhinagar,23.699600677754376
+Farrukhabad,Lucknow,148.19692881817042
+South Dumdum,Madhyamgram,11.246138345499212
+Motihari,Chapra,98.04099555823763
+Puducherry,Vellore,134.02090796985593
+Greater Noida,Noida,21.638814053877727
+Durg,Nagpur,228.09948710412053
+Aligarh,Mathura,59.026091220751816
+North Dumdum,Bidhan Nagar,8.128582446186016
+Sambalpur,Raipur,243.56230592812463
+Coimbatore,Kottayam,163.9615013468543
+Srinagar,Jalandhar,316.01725988387165
+Kishanganj,Bhagalpur,133.4434511574339
+Shahjahanpur,Bareilly,71.6870865475966
+Rampur,Moradabad,22.07300535627156
+Agra,Aligarh,78.93626396210152
+Gadag-Betageri,Shivamogga,165.06650346993445
+Chandrapur,Wardha,113.7794485096995
+Bhopal,Dewas,142.2957714200091
+Madurai,Tiruchirappalli,115.5265599603312
+Dindigul,Tiruppur,107.41830226656953
+Secunderabad,Warangal,130.12927258861757
+Karnal,Muzaffarnagar,72.39805591687792
+Hindupur,Tumkur,68.88767992073802
+Rourkela,Jamshedpur,146.6904248890415
+Malda,Imphal,584.8380026036274
+Tumkur,Anantapur,158.42817849555018
+Badlapur,Ambarnath,10.331911088179023
+Thrissur,Coimbatore,97.2735910828464
+Gopalpur,Naihati,30.193637655954547
+North Dumdum,Madhyamgram,6.087144538112868
+Ozhukarai,Chennai,139.36757638091683
+Mira-Bhayandar,Thane,16.46406736373709
+Tadepalligudem,Bhimavaram,30.246708080349205
+Kadapa,Nandyal,118.09602988489851
+Kirari Suleman Nagar,Sultan Pur Majra,0.4598047795189919
+Bhiwandi,Badlapur,26.495064284027347
+Nadiad,Bhavnagar,126.62870484740023
+Mau,Siwan,85.75020423586976
+Guwahati,Kishanganj,379.98923380351914
+Rohtak,Sultan Pur Majra,52.27914686797229
+Anantapur,Tumkur,158.42817849555018
+Srinagar,Jammu,151.40728086353295
+Udgir,Parbhani,103.4601364360075
+Shimla,Chandigarh,54.25174875016997
+Vasai-Virar,Bhiwandi,33.663253332449784
+Malegaon,Bhusawal,138.46752506344626
+Haldia,Bidhan Nagar,67.49286105796027
+Delhi,Kirari Suleman Nagar,18.821902494459934
+Madhyamgram,Hugli-Chuchura,23.07378838408745
+Satara,Sangli-Miraj & Kupwad,109.53094468155722
+Bulandshahr,Aligarh,61.6842216680627
+Karawal Nagar,Kirari Suleman Nagar,20.97326723519064
+Vadodara,Nadiad,55.68382641947112
+Morena,Jhansi,130.03702880630053
+Tiruvottiyur,Chennai,9.03286202762732
+Khammam,Amaravati,90.4108696049301
+Aurangabad,Malegaon,109.57063048007225
+Sagar,Jhansi,180.54064881407257
+Veraval,Morvi,217.14450616924358
+Agartala,Naihati,310.80502279902134
+Nagpur,Yavatmal,146.64440492456941
+Surendranagar Dudhrej,Jamnagar,171.25887346228717
+Raiganj,Kishanganj,56.33048900292249
+Alwar,Faridabad,117.19016354503518
+Amroha,Moradabad,31.137490055675958
+Karaikudi,Thoothukudi,156.92575027162755
+Surendranagar Dudhrej,Nadiad,117.31890968046558
+Bettiah,Siwan,66.19026395854526
+Hapur,Sambhal,77.39094922267995
+Unnao,Farrukhabad,129.7652203411115
+Dhanbad,Durgapur,94.45438777943518
+Bathinda,Jammu,278.09585739274155
+Mahesana,Nadiad,111.58358183046572
+Muzaffarpur,Motihari,75.29058942976098
+Bhusawal,Jalna,134.98056822255595
+Nanded,Parbhani,56.208538865033496
+Proddatur,Kadapa,42.58368345156997
+Firozabad,Morena,83.43138323205935
+Bihar Sharif,Munger,97.38323472363788
+Rewa,Murwara,148.6749606334611
+Satara,Kolhapur,113.38813709439567
+Kolkata,Kharagpur,110.72041056414072
+Bhubaneswar,Srikakulam,299.06046792560727
+Fatehpur,Satna,147.86910844729755
+Salem,Coimbatore,148.1557900932171
+Bhind,Orai,94.19802203084576
+Kollam,Tirunelveli,127.1280717579002
+Raichur,Bellary,131.58022862191876
+Tirupati,Avadi,93.42571636666743
+Rourkela,Ranchi,131.75049391403326
+Begusarai,Jamalpur,39.49945070896958
+Deoghar,Kulti,84.77448965696132
+Malegaon,Nashik,100.30737619889365
+Nashik,Malegaon,100.30737619889365
+Warangal,Secunderabad,130.12927258861757
+Bhiwandi,Ambarnath,16.168266187961514
+Srikakulam,Bhubaneswar,299.06046792560727
+Gudivada,Vijayawada,40.63736268497931
+Singrauli,Rewa,143.80245514213007
+Sirsa,Patiala,159.0629842931439
+Sikar,Rohtak,198.9356259327262
+Moradabad,Hapur,98.16620898671292
+Davanagere,Hubli–Dharwad,139.88668485498727
+Tenali,Amaravati,33.41966387782931
+Nizamabad,Karimnagar,112.12803419970012
+Kanpur,Orai,100.61115846002137
+Bhubaneswar,Rourkela,241.3929039340649
+Shimla,Jammu,282.70902891719595
+Jamshedpur,Bokaro,97.63599366794514
+Jamshedpur,Kulti,124.47268724240017
+Barasat,Madhyamgram,3.796711643172557
+Guwahati,Imphal,267.316057955279
+Kota,Bhilwara,122.14124084733042
+Vijayanagaram,Berhampur,197.85793033355176
+Coimbatore,Kozhikode,131.60614383711788
+Secunderabad,Ramagundam,179.8041801257195
+Ambarnath,Thane,22.486765507147673
+Srikakulam,Berhampur,146.9509770564193
+Hapur,Bulandshahr,36.7441443552239
+Hajipur,Darbhanga,87.1903901126348
+Rajkot,Gandhidham,109.60933000657762
+Haldia,Maheshtala,52.257289057597426
+Bhagalpur,Malda,118.10043597711265
+Naihati,Baharampur,135.65805213852707
+Saharsa,Katihar,105.61842902032406
+Kolkata,North Dumdum,10.784766424425873
+Belgaum,Kolhapur,97.82230724621559
+Bhatpara,Hugli-Chuchura,3.914800642293774
+Farrukhabad,Firozabad,117.8108940417361
+Jabalpur,Gondia,191.73546511020604
+Patna,Gaya,94.70944233905814
+Hospet,Adoni,102.4808861201856
+Tiruchirappalli,Erode,123.95127805765476
+Bhavnagar,Anand,120.989787890855
+Proddatur,Kurnool,131.52091661133764
+Alappuzha,Tirunelveli,178.85455245117737
+Bilaspur,Durg,134.53872424164018
+Mumbai,Navi Mumbai,16.22521418968108
+Eluru,Kakinada,125.81973269580574
+Burhanpur,Achalpur,132.72867517611434
+Shimla,Dehradun,117.5465901678435
+Prayagraj,Rewa,114.25906237669582
+Saharanpur,Dehradun,62.88044940070293
+Baranagar,Bally,3.2733328087111158
+Gandhinagar,Nadiad,63.0466274519435
+Bhimavaram,Gudivada,58.20268197774683
+Gudivada,Tenali,42.50078176112557
+Mumbai,Kalyan-Dombivli,32.00917795016908
+Sasaram,Arrah,92.13954313042544
+Vellore,Ambattur,112.91686907150627
+Noida,Karawal Nagar,17.80000920131989
+Sikar,Ajmer,139.57355063933753
+Saharanpur,Yamunanagar,31.13589580112041
+Ranchi,Jamshedpur,107.78248351972687
+Coimbatore,Erode,90.50596824699575
+Kollam,Kochi,121.52835501524565
+Wardha,Hinganghat,30.16143421651339
+Hospet,Bellary,59.49907903862063
+Ambala,Karnal,79.74886992986686
+Dharmavaram,Kadapa,118.52846211690765
+Noida,Meerut,59.35711757746316
+Machilipatnam,Guntur,74.79359203971902
+Indore,Bhopal,170.4229365610217
+Serampore,Hugli-Chuchura,17.448676425384186
+Veraval,Gandhidham,241.83287788651432
+Hyderabad,Bidar,118.23331408069319
+Bareilly,Amroha,111.39505201793335
+Raiganj,Purnia,66.87515566681707
+Pimpri-Chinchwad,Satara,105.65949641764769
+Vellore,Avadi,106.70239933031453
+Ghaziabad,Hapur,35.351701602350744
+Unnao,Kanpur,19.27273526197474
+Kurnool,Tadipatri,101.23849014909489
+Nandyal,Guntakal,122.8980232540954
+Arrah,Siwan,80.18534100045159
+Kolkata,Maheshtala,14.07799660109069
+Nagpur,Wardha,67.03064643256337
+Rourkela,Sambalpur,127.98294723773772
+Anantapur,Guntakal,59.34926546687693
+Mumbai,Bhiwandi,31.328134779188506
+Bareilly,Farrukhabad,109.60273935802581
+Bihar Sharif,Danapur,67.28574769091155
+Greater Noida,Faridabad,20.503308647045124
+Jammu,Srinagar,151.40728086353295
+Badlapur,Bhiwandi,26.495064284027347
+Purnia,Malda,108.39608464944703
+Beed,Osmanabad,81.55508817719908
+Hyderabad,Secunderabad,9.048827713819188
+Satna,Fatehpur,147.86910844729755
+Muzaffarpur,Chapra,76.19795716522299
+Bhind,Agra,102.26987848128829
+Narasaraopet,Kavali,147.23297403130297
+Khora,Faridabad,11.753091719735
+Akola,Bhusawal,133.58638250213306
+Baranagar,Madhyamgram,10.577714328173982
+Kottayam,Nagarcoil,186.46944263003596
+Bhiwani,Sikar,160.80982087343418
+Kadapa,Dharmavaram,118.52846211690765
+Nizamabad,Udgir,107.42351279222675
+Bareilly,Sambhal,89.27878883574031
+Nanded,Bidar,139.5995925800942
+South Dumdum,Baranagar,4.539704431476659
+Dindigul,Coimbatore,129.84970344771605
+Bhusawal,Jalgaon,21.580629367155485
+Guntakal,Hospet,106.69367883970409
+Rourkela,Cuttack,213.54152933909066
+Vadodara,Surat,127.30825046117108
+Arrah,Jehanabad,49.85989723964716
+Bellary,Raichur,131.58022862191876
+Erode,Mysore,158.08128493657034
+Deoghar,Jamalpur,93.38477737182173
+Jhansi,Morena,130.03702880630053
+Panvel,Kalyan-Dombivli,26.602537242090953
+Bhind,Etawah,33.271549612019285
+Orai,Kanpur,100.61115846002137
+Tirunelveli,Kottayam,167.02300153376856
+North Dumdum,Serampore,13.506856158357554
+Khandwa,Bhopal,193.76096331340557
+Nizamabad,Ramagundam,145.7964621829982
+Burhanpur,Akola,105.0186668225718
+Guntakal,Nandyal,122.8980232540954
+Jamnagar,Morvi,87.16383107479709
+Ujjain,Burhanpur,211.54635796048743
+Amaravati,Narasaraopet,58.55479224364018
+Achalpur,Burhanpur,132.72867517611434
+Tiruchirappalli,Dindigul,95.92961312541608
+Guna,Shivpuri,92.88532158052583
+Kota,Guna,161.40343136833695
+Chandigarh,Patiala,59.546274844449215
+Mau,Gorakhpur,92.90396578266123
+Tiruvottiyur,Ambattur,16.52374266130822
+Dewas,Bhopal,142.2957714200091
+Saharanpur,Haridwar,59.496289257857946
+Motihari,Siwan,73.2000951368384
+Shivpuri,Bhind,169.76044728647983
+Bhimavaram,Machilipatnam,58.97825508354556
+Ahmedabad,Nadiad,47.34407750730617
+Coimbatore,Thrissur,97.2735910828464
+Varanasi,Mirzapur,48.60151229434917
+Guntur,Narasaraopet,42.5650501256643
+Morena,Agra,75.6385826062508
+Bokaro,Rourkela,204.43352804650752
+Thane,Mumbai,16.744095185965687
+Khandwa,Akola,141.58622965439696
+Burhanpur,Khandwa,57.924974847525256
+Chandigarh,Yamunanagar,84.13446240234681
+Raebareli,Fatehpur,54.768017746852806
+Rajkot,Surendranagar Dudhrej,106.48707722138005
+Alwar,Mathura,102.5201155060679
+Latur,Osmanabad,52.106836610316726
+Arrah,Chapra,26.811595143118545
+Unnao,Raebareli,83.08134942100219
+Shahjahanpur,Farrukhabad,63.39598040852469
+Wardha,Nagpur,67.03064643256337
+Panipat,Muzaffarnagar,71.4707921184931
+Nandyal,Kadapa,118.09602988489851
+Belgaum,Bijapur,168.94936328274173
+Patiala,Bathinda,137.66566874899797
+Eluru,Tadepalligudem,46.472977631678724
+Beed,Aurangabad,109.18984573515463
+Saharsa,Begusarai,69.53962438261205
+Dharmavaram,Guntakal,90.03733902782628
+Alappuzha,Nagarcoil,189.74443092132765
+Hugli-Chuchura,Baharampur,134.19539985580758
+Chandigarh,Panchkula,9.150160229950027
+Begusarai,Munger,33.92765333797102
+Nangloi Jat,New Delhi,15.881803968216941
+Sangli-Miraj & Kupwad,Ichalkaranji,20.535314176441048
+Purnia,Saharsa,88.40604088662958
+Varanasi,Jaunpur,56.610289672224894
+Kollam,Kottayam,78.31288930602713
+Bidhan Nagar,Howrah,9.297903936569988
+Ulhasnagar,Kalyan-Dombivli,2.296816274857753
+Bhopal,Khandwa,193.76096331340557
+Bengaluru,Mysore,126.19728043129479
+Bhopal,Sagar,146.66005378184187
+Srinagar,Ludhiana,367.44746887440573
+Alappuzha,Kochi,49.53741325104311
+Osmanabad,Parbhani,129.23235029005335
+Bikaner,Ajmer,218.1457779817195
+Meerut,Amroha,74.19047193174382
+Jalgaon,Nandurbar,142.57955333500783
+Barasat,North Dumdum,9.694821905767974
+Serampore,Bhatpara,15.150104378615092
+Navi Mumbai,Ambarnath,27.310114641854007
+Nangloi Jat,Kirari Suleman Nagar,1.514074066911422
+Darbhanga,Munger,104.3916093535982
+Ambarnath,Badlapur,10.331911088179023
+Tumkur,Shivamogga,178.2965303982088
+Howrah,Maheshtala,11.572974908532467
+Thoothukudi,Thiruvananthapuram,136.46981420692526
+Nagarcoil,Kottayam,186.46944263003596
+Prayagraj,Raebareli,106.55116580151753
+Nagpur,Gondia,120.48316760810233
+Nizamabad,Bidar,103.99038126427145
+Narasaraopet,Tenali,63.54432294908839
+Morena,Shivpuri,124.01665533938662
+Etawah,Bhind,33.271549612019285
+Rohtak,Sikar,198.9356259327262
+Howrah,Haldia,63.01558277662319
+Katihar,Bhagalpur,66.06059379606111
+Bidar,Nizamabad,103.99038126427145
+Kirari Suleman Nagar,New Delhi,16.845595926177108
+Jamnagar,Rajkot,75.7354738991667
+Ludhiana,Sri Ganganagar,218.7137202692613
+Bhavnagar,Surat,94.36954960068336
+Ulhasnagar,Panvel,25.36646751078832
+Kirari Suleman Nagar,Nangloi Jat,1.514074066911422
+Baranagar,Bidhan Nagar,8.417450647367135
+Pimpri-Chinchwad,Navi Mumbai,93.5753728873016
+Hospet,Shivamogga,172.98829615871603
+Tiruvottiyur,Nellore,146.64069185787883
+Hajipur,Muzaffarpur,51.167502115800055
+Jaipur,Alwar,107.21170536453877
+Thiruvananthapuram,Nagarcoil,66.78349878984784
+Karawal Nagar,Ghaziabad,15.259501551917092
+Karawal Nagar,Delhi,13.64110991463314
+Bhiwandi,Mira-Bhayandar,22.379351380547785
+Bhiwani,Rohtak,45.497484195049985
+Uluberia,Baranagar,32.713653499174036
+Delhi,Bhalswa Jahangir Pur,15.367710171610502
+Mysore,Tumkur,124.50224063446322
+Bidhan Nagar,South Dumdum,3.917079569546528
+Karaikudi,Tiruchirappalli,80.05334063569832
+Suryapet,Hyderabad,124.43694667301558
+Faridabad,Gurgaon,27.535018610222423
+Rajpur Sonarpur,Howrah,18.30158921581233
+Mahesana,Gandhidham,238.8581279372856
+Shivpuri,Gwalior,101.77624508945041
+Arrah,Danapur,39.05837757394304
+Maheshtala,Kharagpur,97.22269331543583
+Kadapa,Madanapalle,107.96770004207475
+Gondia,Nagpur,120.48316760810233
+Baranagar,Panihati,5.559746332228015
+Thane,Ulhasnagar,18.83874417985595
+Nellore,Tirupati,108.37621222257944
+Eluru,Rajahmundry,79.61512196237933
+Jabalpur,Rewa,205.97213568987905
+Guwahati,Aizawl,288.98750190852235
+Thoothukudi,Nagarcoil,105.3068587118306
+Karimnagar,Nizamabad,112.12803419970012
+Warangal,Miryalaguda,122.56440421668626
+Bulandshahr,Amroha,81.8175050524167
+Ratlam,Kota,220.44524632926138
+Danapur,Bihar Sharif,67.28574769091155
+Siwan,Mau,85.75020423586976
+Ichalkaranji,Kolhapur,25.22409920086904
+Tirupati,Pallavaram,108.07695913177105
+Nellore,Avadi,148.745411776903
+Ichalkaranji,Hubli–Dharwad,156.82077076440785
+Gandhidham,Mahesana,238.8581279372856
+Firozabad,Agra,39.71218443989183
+Howrah,Kharagpur,107.02453226083755
+Motihari,Bagaha,99.49341680522522
+Varanasi,Singrauli,129.03402135394728
+Korba,Bilaspur,61.743549483206905
+Kalyan-Dombivli,Mira-Bhayandar,30.37527487222332
+Bhilwara,Kota,122.14124084733042
+Badlapur,Navi Mumbai,29.251431412750893
+Aligarh,Greater Noida,85.02396080526883
+Maheshtala,Bidhan Nagar,19.283815025812096
+Dharmavaram,Proddatur,96.14239731095391
+Jalandhar,Bathinda,135.67917886156934
+Rampur,Sambhal,50.250974904629736
+Karimnagar,Suryapet,153.4510857616062
+Katihar,Malda,80.79091372381718
+Pali,Mahesana,258.93874973011964
+Salem,Dindigul,146.1924418371875
+Bhiwani,Sirsa,136.71594047523394
+Kottayam,Alappuzha,23.912986250423387
+Raipur,Bilaspur,108.26535883249456
+Davanagere,Gadag-Betageri,110.6910609063932
+Pimpri-Chinchwad,Badlapur,81.94938093119613
+Singrauli,Varanasi,129.03402135394728
+Sirsa,Bikaner,236.7315836053779
+Bengaluru,Salem,159.7297186535511
+Machilipatnam,Vijayawada,66.61215698524902
+Madurai,Karaikudi,73.4267307468611
+Ahmednagar,Nashik,141.8278895824803
+Chennai,Tirupati,110.7484891639089
+Arrah,Hajipur,57.151007931986044
+Barshi,Osmanabad,41.08474088773742
+Nadiad,Anand,17.58556575931415
+Bhagalpur,Katihar,66.06059379606111
+Bhubaneswar,Kharagpur,275.8673964360869
+Howrah,Rajpur Sonarpur,18.30158921581233
+Bhilai,Raipur,26.251509928702802
+Ambarnath,Panvel,25.032194743537456
+Chandrapur,Karimnagar,168.98432089554294
+Adoni,Raichur,64.83343403290182
+Ichalkaranji,Belgaum,94.56991532543886
+Secunderabad,Nizamabad,143.51550100455964
+Vijayanagaram,Rajahmundry,211.38252648536667
+Buxar,Siwan,82.57581495175836
+Kolkata,South Dumdum,5.640839506676831
+Gaya,Jehanabad,51.48797416129443
+Kalyan-Dombivli,Mumbai,32.00917795016908
+Jaunpur,Gorakhpur,135.73540383246845
+Ludhiana,Sirsa,172.74299697182255
+Muzaffarpur,Bettiah,116.22567038903045
+Sultan Pur Majra,Nangloi Jat,1.652153861858203
+Bally,Kolkata,9.676666314204951
+Bellary,Tadipatri,120.14208988419276
+Pune,Ahmednagar,111.08460201612088
+Navi Mumbai,Ulhasnagar,26.09809585240129
+Kadapa,Tadipatri,99.53725473424143
+Dindigul,Tiruchirappalli,95.92961312541608
+Hinganghat,Nagpur,69.53061445963277
+Bareilly,Rampur,63.94638101068246
+Ambattur,Tiruvottiyur,16.52374266130822
+Agra,Mathura,48.76625893524041
+Bareilly,Shahjahanpur,71.6870865475966
+Baharampur,Malda,101.97125964789517
+Wardha,Gondia,183.20332881314337
+Udgir,Nizamabad,107.42351279222675
+Osmanabad,Beed,81.55508817719908
+Amravati,Nagpur,138.81779863306338
+Kakinada,Vijayanagaram,176.74130763521035
+Latur,Beed,106.78990910544488
+Noida,Loni,20.39205675830105
+Hinganghat,Yavatmal,88.23892879382667
+Firozabad,Gwalior,106.99320295879464
+Navi Mumbai,Thane,20.335362019293097
+Malda,Raiganj,67.65818169803362
+Hyderabad,Miryalaguda,130.03519184715557
+Anand,Surat,150.66030669836127
+Pallavaram,Chennai,18.696186495410775
+Adoni,Hospet,102.4808861201856
+Jamshedpur,Mango,5.104867537596703
+Farrukhabad,Shahjahanpur,63.39598040852469
+Bhind,Jhansi,125.98106363127337
+Jehanabad,Dehri,87.81056948055515
+Guntur,Machilipatnam,74.79359203971902
+Greater Noida,Aligarh,85.02396080526883
+Khammam,Suryapet,57.286682541340845
+Tirunelveli,Kollam,127.1280717579002
+Barshi,Ahmednagar,138.49599723032713
+Bhalswa Jahangir Pur,Nangloi Jat,11.10564801313478
+Shivpuri,Kota,185.05416766383166
+Amaravati,Tenali,33.41966387782931
+Khandwa,Burhanpur,57.924974847525256
+Hugli-Chuchura,Madhyamgram,23.07378838408745
+Bhalswa Jahangir Pur,Loni,11.441365253276613
+Mahesana,Udaipur,169.57768873929027
+Noida,Ghaziabad,14.7958637297449
+Sonipat,Rohtak,44.43752537291199
+Bardhaman,Durgapur,66.28077053646801
+Sultan Pur Majra,Bhalswa Jahangir Pur,10.147708165767229
+Gorakhpur,Mau,92.90396578266123
+Shimla,Ambala,88.73628359435645
+Udaipur,Bhilwara,128.45822798361542
+Bellary,Adoni,69.700446035756
+Begusarai,Bihar Sharif,66.32888132451421
+Siwan,Buxar,82.57581495175836
+Bhind,Firozabad,74.54160598336397
+Aizawl,Guwahati,288.98750190852235
+New Delhi,Faridabad,23.51543712524717
+Kalaburagi,Raichur,138.2999872652364
+Serampore,Baranagar,12.612673647611793
+Hospet,Davanagere,102.3446474885386
+Morvi,Junagadh,149.30958094581808
+Nangloi Jat,Karawal Nagar,21.038664638154753
+Madanapalle,Hindupur,113.47105785100915
+Surat,Nandurbar,147.23453749104755
+Kottayam,Thrissur,109.39834672330817
+Suryapet,Khammam,57.286682541340845
+Morvi,Rajkot,58.0198750431626
+Kanpur,Bahraich,176.86901057544097
+Tiruchirappalli,Salem,113.13372464537996
+Latur,Nanded,114.12329535417285
+Sonipat,Bhalswa Jahangir Pur,31.497712696854588
+Ahmedabad,Surendranagar Dudhrej,93.94061026503962
+Hyderabad,Karimnagar,138.3095624715045
+Bokaro,Jamshedpur,97.63599366794514
+Jammu,Ludhiana,222.7120054787472
+Hyderabad,Suryapet,124.43694667301558
+Jalandhar,Srinagar,316.01725988387165
+Fatehpur,Unnao,75.55635537962296
+Latur,Parbhani,99.47156730200295
+Etawah,Morena,106.68778379683262
+Miryalaguda,Khammam,73.74366409281873
+Siliguri,Saharsa,204.44378450000306
+Ambala,Yamunanagar,55.99114413260983
+Satna,Prayagraj,138.09532513170697
+Delhi,Noida,9.848823883073331
+Hajipur,Patna,13.066841865901178
+Gudivada,Eluru,33.55817881266829
+Surendranagar Dudhrej,Gandhinagar,110.90558328761605
+Bulandshahr,Noida,54.853109519540915
+Raichur,Guntakal,114.5357774632927
+Sirsa,Ludhiana,172.74299697182255
+Khammam,Miryalaguda,73.74366409281873
+Guntur,Tenali,22.65075881224299
+Hospet,Hubli–Dharwad,143.30705816222667
+Korba,Bhilai,184.62551206539607
+Varanasi,Prayagraj,117.90037555653647
+Vijayawada,Gudivada,40.63736268497931
+Alappuzha,Thiruvananthapuram,126.38565228411873
+Hubli–Dharwad,Gadag-Betageri,59.41291411704099
+New Delhi,Greater Noida,33.48256853159079
+South Dumdum,Howrah,7.974894246959548
+Mau,Chapra,118.07534682057315
+Munger,Jamalpur,9.669230179822724
+Patiala,Yamunanagar,90.21453367400116
+Tumkur,Hindupur,68.88767992073802
+Rajahmundry,Vijayanagaram,211.38252648536667
+Jaunpur,Mirzapur,65.88744017780938
+Kulti,Dhanbad,43.39075477752245
+Warangal,Suryapet,92.05582248135923
+Chapra,Jehanabad,68.69870062611965
+Berhampur,Sambalpur,254.5515354700655
+Kulti,Durgapur,51.60949956206048
+Kottayam,Kollam,78.31288930602713
+Nagarcoil,Thoothukudi,105.3068587118306
+Greater Noida,New Delhi,33.48256853159079
+Kota,Ratlam,220.44524632926138
+Ramagundam,Karimnagar,51.37419060856225
+Hugli-Chuchura,Barasat,22.038659818397523
+Raebareli,Jaunpur,154.02579234451972
+Katihar,Purnia,29.480855566807286
+Kharagpur,Howrah,107.02453226083755
+Thanjavur,Tiruchirappalli,47.30438066866565
+Ahmednagar,Barshi,138.49599723032713
+Machilipatnam,Rajahmundry,116.69248372380278
+Noida,Khora,24.953480951794948
+Amaravati,Guntur,24.881245569991627
+Orai,Unnao,119.84034407076068
+Gandhidham,Jamnagar,68.10727576786769
+Rohtak,Sirsa,167.61933149638426
+Madanapalle,Tumkur,153.19624648394395
+Siliguri,Raiganj,125.08860418972016
+Motihari,Hajipur,110.37764910876851
+Katihar,Saharsa,105.61842902032406
+Munger,Deoghar,102.95066114297103
+Mira-Bhayandar,Vasai-Virar,20.690838258544968
+Uluberia,Haldia,45.03529871149814
+Sambalpur,Korba,165.18115024431881
+Malda,Baharampur,101.97125964789517
+Sonipat,Panipat,44.48729824728315
+Maheshtala,Bally,18.47575652541502
+Tiruppur,Mysore,153.03543178667488
+Dehradun,Yamunanagar,74.98562898563155
+Panihati,Bhatpara,20.43087722557488
+Pune,Ambarnath,103.971131445377
+Tenali,Vijayawada,30.74652974251577
+Mango,Asansol,123.4171485981295
+Panihati,North Dumdum,6.521187006095328
+Saharanpur,Karnal,61.96912093643339
+Ujjain,Dewas,36.17009058238722
+Kurnool,Nandyal,60.285251921124335
+Ichalkaranji,Satara,120.41030511474813
+Yamunanagar,Haridwar,86.78245238413912
+Rajpur Sonarpur,Maheshtala,19.335499960066397
+Tiruchirappalli,Madurai,115.5265599603312
+Khora,Noida,24.953480951794948
+Dehri,Gaya,85.62859371822913
+Tenali,Ongole,103.4727627887799
+Danapur,Chapra,36.292496443796466
+Warangal,Ramagundam,89.28788673875005
+Gurgaon,Alwar,107.87813199159827
+Arrah,Dehri,86.14082043745738
+Surendranagar Dudhrej,Ahmedabad,93.94061026503962
+Madurai,Thoothukudi,124.52898167670027
+Bokaro,Ranchi,90.43473030062466
+Mumbai,Thane,16.744095185965687
+Pune,Pimpri-Chinchwad,12.199102859007844
+Eluru,Gudivada,33.55817881266829
+Berhampur,Cuttack,169.87625897626594
+Avadi,Chennai,19.490535936370165
+Sasaram,Buxar,68.06537451615499
+Orai,Bhind,94.19802203084576
+Karaikudi,Erode,182.13751099373343
+Rajahmundry,Visakhapatnam,177.28953650125234
+Bidar,Nanded,139.5995925800942
+Achalpur,Hinganghat,157.08907200755078
+Surendranagar Dudhrej,Gandhidham,167.4713154820454
+Barshi,Bijapur,156.14467975048476
+Dhanbad,Asansol,58.48639815670491
+Gorakhpur,Bagaha,77.57578643105944
+Ratlam,Ujjain,79.06077992950527
+Nellore,Kadapa,125.59555134648652
+Latur,Kalaburagi,122.34751898303183
+Bidar,Secunderabad,116.18170483598551
+Nagpur,Durg,228.09948710412053
+Badlapur,Pimpri-Chinchwad,81.94938093119613
+Saharanpur,Ambala,86.95178722345067
+Loni,Hapur,48.37893094653589
+Tenali,Gudivada,42.50078176112557
+Nashik,Kalyan-Dombivli,109.35780214169492
+Jabalpur,Satna,183.75369699580014
+Aligarh,Bulandshahr,61.6842216680627
+Ajmer,Kota,184.74143233951003
+Ambala,Saharanpur,86.95178722345067
+Karaikudi,Madurai,73.4267307468611
+Raiganj,Guwahati,367.8376096324282
+Osmanabad,Barshi,41.08474088773742
+Bhagalpur,Purnia,75.68781610984435
+Satna,Raebareli,185.076394993341
+Begusarai,Darbhanga,86.51665049791798
+Chandrapur,Yavatmal,133.1384065711916
+Mango,Dhanbad,110.30317827661555
+Chandigarh,Jalandhar,131.36452985262179
+Serampore,Gopalpur,47.77660978143442
+Danapur,Jehanabad,45.94033138328724
+Nellore,Ongole,118.38643476187625
+Dhule,Nandurbar,75.10014153317596
+Bokaro,Dhanbad,31.992692845654847
+Saharanpur,Muzaffarnagar,55.613396074494446
+Secunderabad,Suryapet,123.99463262004542
+Sangli-Miraj & Kupwad,Solapur,167.99158395851396
+Faridabad,Bulandshahr,53.02285080782774
+Baharampur,Gopalpur,111.37414035167376
+Rajpur Sonarpur,Bidhan Nagar,15.477347148590827
+Ulhasnagar,Ambarnath,3.972989533195734
+Shimla,Panchkula,54.11250960995895
+Sagar,Jabalpur,144.87273347903187
+Kottayam,Thiruvananthapuram,127.12434546736058
+Aizawl,Barasat,447.2635553144647
+Durg,Gondia,116.32112070133203
+Ludhiana,Srinagar,367.44746887440573
+Firozabad,Farrukhabad,117.8108940417361
+Darbhanga,Muzaffarpur,51.12409628597445
+Guntur,Ongole,97.89818349120685
+Thoothukudi,Kollam,168.48262913650342
+Surendranagar Dudhrej,Rajkot,106.48707722138005
+Osmanabad,Solapur,74.45094706954922
+Gandhinagar,Udaipur,183.6609944262495
+Morvi,Veraval,217.14450616924358
+Delhi,Karawal Nagar,13.64110991463314
+Navi Mumbai,Pimpri-Chinchwad,93.5753728873016
+Danapur,Gaya,97.06989543549301
+Rampur,Bareilly,63.94638101068246
+Kolkata,Howrah,4.390359586923903
+Ichalkaranji,Sangli-Miraj & Kupwad,20.535314176441048
+Sagar,Bhopal,146.66005378184187
+Kolhapur,Satara,113.38813709439567
+Fatehpur,Lucknow,103.38462689950377
+Bikaner,Sirsa,236.7315836053779
+Morena,Etawah,106.68778379683262
+Thiruvananthapuram,Kollam,54.22890998701083
+Bhavnagar,Junagadh,176.87827019842618
+Dehradun,Haridwar,46.30671002898456
+Kolkata,Bally,9.676666314204951
+Patna,Arrah,48.098876899452925
+Jalandhar,Ludhiana,53.26895094581426
+Alwar,Gurgaon,107.87813199159827
+Raipur,Korba,163.86407804881887
+Warangal,Karimnagar,71.71830148682118
+Hajipur,Danapur,18.435275583764582
+Kochi,Kozhikode,155.7566584295451
+Satara,Ahmednagar,172.6091348663451
+Amritsar,Sri Ganganagar,212.93683734012757
+Ambarnath,Kalyan-Dombivli,6.171626552947294
+Thrissur,Kozhikode,92.96304195712551
+Nashik,Ulhasnagar,109.38703897917506
+Jehanabad,Danapur,45.94033138328724
+Sultan Pur Majra,Karawal Nagar,20.519148834097784
+Panchkula,Patiala,60.61542268656506
+Pali,Jodhpur,64.61741499464479
+Coimbatore,Mysore,149.2923000689435
+Delhi,Greater Noida,31.471079863764363
+Gondia,Durg,116.32112070133203
+Bellary,Dharmavaram,114.03954486554476
+Hubli–Dharwad,Belgaum,77.62038723617744
+Sagar,Murwara,176.47349583169154
+Raipur,Sambalpur,243.56230592812463
+Puducherry,Avadi,136.815720085667
+Hubli–Dharwad,Davanagere,139.88668485498727
+Guna,Sagar,167.85533412884845
+Kharagpur,Kolkata,110.72041056414072
+Alwar,Bharatpur,91.05242955937393
+Singrauli,Sasaram,161.0652583547804
+Khammam,Guntur,109.7230582047356
+Suryapet,Karimnagar,153.4510857616062
+Karnal,Panipat,33.24254385523035
+Nandurbar,Jalgaon,142.57955333500783
+Moradabad,Amroha,31.137490055675958
+Tadepalligudem,Eluru,46.472977631678724
+Bhubaneswar,Berhampur,152.48187044759513
+Hyderabad,Warangal,136.47303420444445
+Delhi,New Delhi,2.1048582623617786
+Dharmavaram,Anantapur,30.69791703838238
+Maheshtala,Haldia,52.257289057597426
+Visakhapatnam,Rajahmundry,177.28953650125234
+Aurangabad,Ahmednagar,108.34412058387133
+Munger,Saharsa,57.113042233504565
+Satna,Jabalpur,183.75369699580014
+Srinagar,Chandigarh,415.69082775236626
+Bhind,Morena,78.56349074344557
+Suryapet,Miryalaguda,30.855386440677286
+Ludhiana,Ambala,106.52814126197799
+Hinganghat,Amravati,117.62565249129217
+Uluberia,Rajpur Sonarpur,32.495047727467075
+Lucknow,Shahjahanpur,153.83237901060446
+Bhagalpur,Kishanganj,133.4434511574339
+Jalgaon,Dhule,83.70262151054064
+Ahmedabad,Mahesana,66.55742591336248
+Faridabad,Greater Noida,20.503308647045124
+Bardhaman,Kulti,117.52400038448317
+Bhilai,Gondia,125.83943165790748
+Jamshedpur,Rourkela,146.6904248890415
+Wardha,Amravati,89.75112023038203
+Unnao,Bahraich,157.92441299071504
+Avadi,Nellore,148.745411776903
+Kolkata,Uluberia,28.82304106705593
+Miryalaguda,Amaravati,106.88965507664334
+Ulhasnagar,Navi Mumbai,26.09809585240129
+Vasai-Virar,Thane,35.306394517000754
+Dhanbad,Ranchi,122.3502346900337
+Chittoor,Avadi,108.83246112946013
+Chittoor,Madanapalle,74.59187872205274
+Erode,Karaikudi,182.13751099373343
+Shivamogga,Hospet,172.98829615871603
+Warangal,Khammam,99.63360817641349
+Achalpur,Akola,81.40941401579877
+Chapra,Buxar,78.89519023332709
+Kochi,Coimbatore,141.20309892385404
+Amaravati,Gudivada,51.328606217649565
+Patna,Danapur,10.122021970298823
+Nashik,Ahmednagar,141.8278895824803
+Asansol,Mango,123.4171485981295
+Jehanabad,Sasaram,100.53641752521055
+Aizawl,Naihati,448.63215806544486
+Madhyamgram,Gopalpur,49.42710072115438
+Shahjahanpur,Bahraich,169.1826175150915
+Karawal Nagar,Sultan Pur Majra,20.519148834097784
+Patiala,Panchkula,60.61542268656506
+Aizawl,Agartala,146.05462226534695
+Jammu,Amritsar,121.20612325943398
+Deoghar,Bhagalpur,90.81199884787247
+Aizawl,Gopalpur,430.702394129514
+Noida,Faridabad,16.599794355223285
+Jamnagar,Gandhidham,68.10727576786769
+Patna,Chapra,46.25286747839778
+Munger,Darbhanga,104.3916093535982
+Tadipatri,Kurnool,101.23849014909489
+Tiruppur,Salem,106.77401753086664
+Bhusawal,Malegaon,138.46752506344626
+Sonipat,Karawal Nagar,38.48480422749305
+Bilaspur,Bhilai,126.12575192014256
+Haridwar,Saharanpur,59.496289257857946
+Alappuzha,Thrissur,116.06952172963543
+Kalaburagi,Bijapur,130.8596921068666
+Kishanganj,Raiganj,56.33048900292249
+Dehri,Arrah,86.14082043745738
+Siliguri,Katihar,156.26055863947272
+Dehradun,Shimla,117.5465901678435
+Miryalaguda,Narasaraopet,85.97199967117733
+New Delhi,Kirari Suleman Nagar,16.845595926177108
+Gopalpur,Baharampur,111.37414035167376
+Bhavnagar,Ahmedabad,146.91622366804125
+Hubli–Dharwad,Shivamogga,172.9386516478181
+Kalyan-Dombivli,Thane,17.344410368593056
+Rewa,Singrauli,143.80245514213007
+Avadi,Vellore,106.70239933031453
+Hapur,Rampur,119.579142492216
+Sasaram,Dehri,15.765540301534909
+Ahmednagar,Jalna,147.84853694815286
+North Dumdum,Bally,8.155141864830194
+Jaipur,Kota,192.92578394199523
+Jaunpur,Raebareli,154.02579234451972
+Bahraich,Kanpur,176.86901057544097
+Chandigarh,Shimla,54.25174875016997
+Ujjain,Ratlam,79.06077992950527
+Bardhaman,Serampore,72.30946231974532
+Kirari Suleman Nagar,Rohtak,51.93874608176716
+Anand,Mahesana,129.04730562311497
+Fatehpur,Bahraich,199.18041668231166
+Dindigul,Salem,146.1924418371875
+Veraval,Jamnagar,175.43859499413793
+Jalgaon,Malegaon,117.2579283882254
+Gandhidham,Surendranagar Dudhrej,167.4713154820454
+Prayagraj,Singrauli,160.20182037169644
+Jaunpur,Prayagraj,89.77649753341709
+Mahesana,Gandhinagar,49.072330668087204
+Bhimavaram,Kakinada,91.03837567555507
+Ajmer,Bhilwara,122.3073084906298
+Siliguri,Purnia,140.68457264837346
+Jalna,Parbhani,113.1289168176673
+Baharampur,Agartala,310.01521341070736
+Tirunelveli,Thoothukudi,43.88434366015966
+Purnia,Siliguri,140.68457264837346
+Rourkela,Bhubaneswar,241.3929039340649
+Thanjavur,Karaikudi,88.78599800867008
+Osmanabad,Udgir,110.49722328344468
+Jamshedpur,Cuttack,255.5879431264921
+Ajmer,Bikaner,218.1457779817195
+Greater Noida,Bulandshahr,33.948797309519406
+Raichur,Adoni,64.83343403290182
+Cuttack,Berhampur,169.87625897626594
+Jamnagar,Junagadh,112.72352315335085
+Bhagalpur,Deoghar,90.81199884787247
+Noida,Bulandshahr,54.853109519540915
+Naihati,Aizawl,448.63215806544486
+Puducherry,Ambattur,138.84990277193592
+Mysore,Erode,158.08128493657034
+Kalaburagi,Osmanabad,135.85096524507065
+Mango,Bokaro,93.92701729422191
+Hospet,Gadag-Betageri,84.62998208493612
+Yavatmal,Achalpur,126.81095167082866
+Bulandshahr,Mathura,103.1419761422561
+Barasat,Bhatpara,18.157309951757867
+Nellore,Kavali,52.26019060641505
+Miryalaguda,Secunderabad,131.7258668491745
+Ambarnath,Pune,103.971131445377
+Bhopal,Ujjain,166.11755808993522
+Ramagundam,Secunderabad,179.8041801257195
+Suryapet,Secunderabad,123.99463262004542
+Panipat,Saharanpur,84.86773171157546
+Thrissur,Kottayam,109.39834672330817
+Amritsar,Jammu,121.20612325943398
+Tiruppur,Dindigul,107.41830226656953
+Panihati,Barasat,11.76633233165117
+Osmanabad,Latur,52.106836610316726
+Danapur,Arrah,39.05837757394304
+Nanded,Udgir,86.00238052775615
+Amaravati,Suryapet,117.9574603161063
+Patiala,Ambala,38.63541413857873
+Panvel,Ambarnath,25.032194743537456
+Tiruppur,Erode,48.472755442208005
+Mangalore,Hubli–Dharwad,283.20996218489046
+Mango,Rourkela,151.30989530931512
+Raipur,Durg,36.838955445570214
+Beed,Barshi,84.32312005061492
+Imphal,Baharampur,581.0836407259147
+Erode,Salem,58.36403183099322
+Vellore,Ozhukarai,130.55978362717312
+Eluru,Bhimavaram,48.51458841055762
+Udgir,Barshi,151.23740479603012
+Kalyan-Dombivli,Bhiwandi,10.193986410982255
+Kozhikode,Mangalore,207.4604513328281
+Guntakal,Adoni,51.81559665008085
+Anantapur,Bellary,86.90357698621752
+Anand,Bhavnagar,120.989787890855
+Fatehpur,Rewa,162.59345436002295
+Kulti,Deoghar,84.77448965696132
+Nagarcoil,Kollam,120.15756110855911
+Beed,Jalna,95.5508128525009
+Indore,Ratlam,108.11911010980187
+Kharagpur,Haldia,82.21770882517352
+Lucknow,Unnao,56.576228909238054
+Jhansi,Sagar,180.54064881407257
+Guntakal,Anantapur,59.34926546687693
+Korba,Singrauli,205.9379685853779
+Howrah,Uluberia,25.64412637475763
+Puducherry,Pallavaram,123.01549385432246
+Ludhiana,Panchkula,98.679988760578
+Nashik,Dhule,143.13520645492176
+Sultan Pur Majra,Bhiwani,91.99178936521146
+Bihar Sharif,Jehanabad,53.62369796147455
+Tadepalligudem,Gudivada,71.373743795702
+Kakinada,Gudivada,147.32845304803067
+Siwan,Gorakhpur,112.73161722746167
+Bally,North Dumdum,8.155141864830194
+Patiala,Karnal,93.41678747109783
+Visakhapatnam,Kakinada,136.63917232067055
+Nellore,Tiruvottiyur,146.64069185787883
+Tiruvottiyur,Tirupati,108.54663906833599
+Panchkula,Yamunanagar,75.41691070870067
+Guna,Bhopal,154.8594836366133
+Muzaffarnagar,Yamunanagar,82.58415588444726
+Prayagraj,Varanasi,117.90037555653647
+Hindupur,Dharmavaram,71.17750714986913
+Khora,Alwar,106.88395495885614
+Dhanbad,Deoghar,80.42656783761736
+Gopalpur,Aizawl,430.702394129514
+Kozhikode,Tiruppur,170.58420372360376
+Bhavnagar,Vadodara,123.77002621977725
+Ahmedabad,Bhavnagar,146.91622366804125
+Ambattur,Ozhukarai,138.23733215000644
+Morvi,Ahmedabad,179.75926217068704
+Amroha,Hapur,70.10384302911115
+Hugli-Chuchura,Bhatpara,3.914800642293774
+Sultan Pur Majra,Gurgaon,27.196235238225622
+Raiganj,Katihar,55.07882740874086
+Karawal Nagar,Noida,17.80000920131989
+Bihar Sharif,Patna,58.38236912329294
+Sultan Pur Majra,New Delhi,16.559343383331576
+Darbhanga,Saharsa,77.01933500663137
+Deoghar,Dhanbad,80.42656783761736
+Gwalior,Orai,131.6312364806552
+Gudivada,Machilipatnam,32.54346951265928
+Noida,Hapur,47.936393986977016
+Hajipur,Motihari,110.37764910876851
+Ahmednagar,Pimpri-Chinchwad,110.42259318556924
+Bellary,Guntakal,50.303301562878474
+Bahraich,Fatehpur,199.18041668231166
+Ludhiana,Amritsar,124.44941958834187
+Jalandhar,Panchkula,140.42514922725442
+Raiganj,Malda,67.65818169803362
+Jalandhar,Sri Ganganagar,225.34820579131085
+Avadi,Ozhukarai,136.0306617022142
+Kishanganj,Guwahati,379.98923380351914
+Kulti,Asansol,15.29976021646479
+Salem,Erode,58.36403183099322
+Sangli-Miraj & Kupwad,Bijapur,121.84684453215583
+Chapra,Arrah,26.811595143118545
+Haridwar,Meerut,115.91943960929578
+Rajkot,Jamnagar,75.7354738991667
+Ambala,Chandigarh,41.14212285848684
+Surat,Nadiad,165.13734821482532
+Bally,Maheshtala,18.47575652541502
+Bahraich,Unnao,157.92441299071504
+Nangloi Jat,Bhiwani,91.95985060474314
+Kolhapur,Bijapur,157.97276940214968
+Ambarnath,Nashik,108.10914484644087
+Khora,Greater Noida,32.06899790977133
+Rajkot,Junagadh,92.77458954739616
+Patiala,Ludhiana,80.99007954597377
+Thanjavur,Dindigul,138.62711233744935
+Burhanpur,Dhule,158.13738945794992
+Rajpur Sonarpur,Kolkata,15.15754319940201
+Ambala,Shimla,88.73628359435645
+Ajmer,Pali,151.06691392954934
+Surendranagar Dudhrej,Bhavnagar,115.34785566647301
+Ahmednagar,Beed,108.72953686776619
+Alappuzha,Kollam,73.32427229228506
+Nadiad,Surendranagar Dudhrej,117.31890968046558
+Kirari Suleman Nagar,Sonipat,32.862871493220766
+Gandhinagar,Vadodara,117.10570213330502
+Ongole,Nellore,118.38643476187625
+Kakinada,Bhimavaram,91.03837567555507
+Gwalior,Shivpuri,101.77624508945041
+Prayagraj,Satna,138.09532513170697
+Achalpur,Khandwa,135.18988114671865
+Gandhinagar,Ahmedabad,23.699600677754376
+Gandhinagar,Surendranagar Dudhrej,110.90558328761605
+Nashik,Surat,166.7350656645417
+Tumkur,Mangalore,249.96650429490592
+Guntakal,Bellary,50.303301562878474
+Guwahati,Siliguri,335.49529954494375
+Chittoor,Pallavaram,117.14453888103
+Dharmavaram,Tadipatri,63.324827639403445
+Patiala,Amritsar,204.66245558344824
+Nandyal,Kurnool,60.285251921124335
+Bihar Sharif,Begusarai,66.32888132451421
+Ambala,Panchkula,36.263977014992854
+Osmanabad,Kalaburagi,135.85096524507065
+Anantapur,Dharmavaram,30.69791703838238
+Bettiah,Motihari,44.41921715208591
+Burhanpur,Indore,161.15249051169172
+Naihati,Gopalpur,30.193637655954547
+Durg,Bilaspur,134.53872424164018
+Kalyan-Dombivli,Badlapur,16.39201438225776
+Patna,Jehanabad,45.08059948159605
+Siliguri,Kishanganj,83.56001221220279
+Shivamogga,Davanagere,70.73273734091687
+Farrukhabad,Bareilly,109.60273935802581
+Kottayam,Kochi,46.968078011601655
+Avadi,Pallavaram,16.7830925040507
+Bulandshahr,Sambhal,71.08951694147387
+Guntur,Vijayawada,30.30119872365417
+Bhusawal,Dhule,105.19149960909222
+Farrukhabad,Bhind,120.91851983872056
+Salem,Tiruchirappalli,113.13372464537996
+Thane,Ambarnath,22.486765507147673
+Solapur,Osmanabad,74.45094706954922
+Raebareli,Bahraich,154.30693041868616
+Guna,Kota,161.40343136833695
+Sirsa,Bhiwani,136.71594047523394
+Kolkata,Baranagar,8.061632181730682
+Satara,Ichalkaranji,120.41030511474813
+Morena,Firozabad,83.43138323205935
+Jaipur,Bhilwara,210.69835730519657
+Bidhan Nagar,Haldia,67.49286105796027
+Firozabad,Bhind,74.54160598336397
+Sambhal,Amroha,36.960240936660476
+Gorakhpur,Jaunpur,135.73540383246845
+Panvel,Ulhasnagar,25.36646751078832
+Bhavnagar,Nadiad,126.62870484740023
+Nadiad,Mahesana,111.58358183046572
+Beed,Solapur,147.497759510217
+Lucknow,Bahraich,102.73499742571467
+Baranagar,Uluberia,32.713653499174036
+North Dumdum,South Dumdum,5.189648308955963
+Shivpuri,Jhansi,92.36533796903727
+Gurgaon,Kirari Suleman Nagar,26.997952923429903
+Bally,Howrah,7.858755393736518
+Rajpur Sonarpur,South Dumdum,18.975349888896663
+Bellary,Hospet,59.49907903862063
+Jaunpur,Varanasi,56.610289672224894
+Madhyamgram,Bhatpara,19.34281320757954
+Tirunelveli,Alappuzha,178.85455245117737
+Thoothukudi,Tirunelveli,43.88434366015966
+Kanpur,Lucknow,75.84677176811778
+Beed,Parbhani,111.58678224352124
+Nadiad,Vadodara,55.68382641947112
+Chapra,Mau,118.07534682057315
+Kalaburagi,Solapur,105.0712791454024
+Aizawl,Imphal,172.44051117532865
+Vasai-Virar,Mira-Bhayandar,20.690838258544968
+Nangloi Jat,Bhalswa Jahangir Pur,11.10564801313478
+Udaipur,Mahesana,169.57768873929027
+Darbhanga,Begusarai,86.51665049791798
+Gandhidham,Morvi,77.28621376883889
+Fatehpur,Orai,133.08845656572836
+Naihati,Bardhaman,68.2316590024283
+Kamarhati,Madhyamgram,8.880637110463615
+Panchkula,Dehradun,119.10646933603253
+Hindupur,Tadipatri,133.97381270089747
+Bilaspur,Raipur,108.26535883249456
+Kalaburagi,Latur,122.34751898303183
+Haldia,Kharagpur,82.21770882517352
+Parbhani,Beed,111.58678224352124
+Kharagpur,Uluberia,82.32029983496447
+Ranchi,Bokaro,90.43473030062466
+Barshi,Latur,93.15329161718152
+South Dumdum,Bally,7.596333432063451
+Tirupati,Chennai,110.7484891639089
+Ongole,Amaravati,122.62616454149038
+Mathura,Aligarh,59.026091220751816
+Anand,Nadiad,17.58556575931415
+Singrauli,Korba,205.9379685853779
+Bardhaman,Hugli-Chuchura,65.06834360490453
+Bhusawal,Akola,133.58638250213306
+Nagpur,Jabalpur,240.86531432952216
+Uluberia,Maheshtala,14.947544764511198
+New Delhi,Delhi,2.1048582623617786
+Vellore,Tiruvottiyur,129.33885912588045
+Navi Mumbai,Badlapur,29.251431412750893
+Karawal Nagar,Meerut,50.78672350403127
+Nanded,Yavatmal,144.9836539171448
+Hubli–Dharwad,Hospet,143.30705816222667
+Sambalpur,Bhubaneswar,235.69396954658205
+Jodhpur,Pali,64.61741499464479
+Badlapur,Kalyan-Dombivli,16.39201438225776
+Chittoor,Ambattur,114.97969437114092
+Surat,Nashik,166.7350656645417
+Kozhikode,Kottayam,201.19197928248624
+Barshi,Solapur,66.38167185585844
+Bhilwara,Ajmer,122.3073084906298
+Amritsar,Patiala,204.66245558344824
+Tenali,Guntur,22.65075881224299
+New Delhi,Khora,27.017663879193112
+Baharampur,Durgapur,112.901943822458
+Nangloi Jat,Sultan Pur Majra,1.652153861858203
+Mysore,Kozhikode,151.117095280642
+Kolhapur,Belgaum,97.82230724621559
+Arrah,Sasaram,92.13954313042544
+Sambhal,Aligarh,89.99005465399013
+Gopalpur,Hugli-Chuchura,30.667231765012428
+Bharatpur,Aligarh,94.5559380170458
+Bhalswa Jahangir Pur,Sonipat,31.497712696854588
+Khora,New Delhi,27.017663879193112
+Begusarai,Bhagalpur,89.45515161891967
+Tiruppur,Kozhikode,170.58420372360376
+Bidhan Nagar,North Dumdum,8.128582446186016
+Mirzapur,Prayagraj,79.47618391272447
+Gondia,Raipur,150.58588905489933
+Sasaram,Jehanabad,100.53641752521055
+Bellary,Davanagere,127.8819056724344
+Yavatmal,Nagpur,146.64440492456941
+Rajahmundry,Eluru,79.61512196237933
+Delhi,Khora,26.716095313892335
+Raebareli,Lucknow,75.40019926734935
+Bijapur,Kolhapur,157.97276940214968
+Guntur,Gudivada,60.12228837480797
+Jehanabad,Hajipur,57.88414149735674
+Amravati,Yavatmal,82.22226584283028
+Dhanbad,Bokaro,31.992692845654847
+Loni,Sonipat,36.651593281588134
+Bagaha,Mau,141.71468347971307
+Bhiwani,Gurgaon,94.85921291724794
+Junagadh,Morvi,149.30958094581808
+Gudivada,Rajahmundry,106.36855940855345
+Bagaha,Siwan,105.20992237143629
+Meerut,Noida,59.35711757746316
+Panchkula,Jalandhar,140.42514922725442
+Visakhapatnam,Tadepalligudem,211.48765784925774
+Vijayanagaram,Srikakulam,56.05171362521196
+Chennai,Puducherry,139.5863606038726
+Bhalswa Jahangir Pur,New Delhi,14.209790284276359
+Udaipur,Ratlam,195.47054198565388
+Hugli-Chuchura,Bardhaman,65.06834360490453
+Jhansi,Gwalior,93.56756872313831
+Nanded,Latur,114.12329535417285
+Indore,Burhanpur,161.15249051169172
+Khandwa,Bhusawal,104.56858054378114
+Sangli-Miraj & Kupwad,Kolhapur,40.03652268276875
+Udaipur,Jodhpur,200.31248908459878
+North Dumdum,Panihati,6.521187006095328
+Srinagar,Amritsar,272.50598215032545
+Madurai,Thanjavur,146.90232337600463
+Gurgaon,New Delhi,24.84184467869004
+Yamunanagar,Karnal,57.45466862778352
+Kavali,Ongole,66.21246467287035
+New Delhi,Nangloi Jat,15.881803968216941
+Karnal,Sonipat,77.45774685356676
+Vijayawada,Eluru,56.029223942018305
+Rohtak,Bhiwani,45.497484195049985
+Thiruvananthapuram,Alappuzha,126.38565228411873
+Barasat,Kamarhati,12.611690936065973
+Durgapur,Kulti,51.60949956206048
+Chapra,Bagaha,163.2681981171279
+Narasaraopet,Guntur,42.5650501256643
+Bengaluru,Tumkur,66.6807660481101
+Agra,Morena,75.6385826062508
+Thanjavur,Puducherry,145.0555546054773
+Shimla,Yamunanagar,108.46308798437448
+Muzaffarnagar,Meerut,55.82828654657396
+Ludhiana,Chandigarh,90.391686973018
+Bhusawal,Khandwa,104.56858054378114
+Guntur,Miryalaguda,111.12792977792559
+Gwalior,Guna,193.90850758856755
+Bagaha,Gorakhpur,77.57578643105944
+Cuttack,Bhubaneswar,28.715022196534704
+Sikar,Jodhpur,258.39929201313
+Narasaraopet,Ongole,81.16844950191438
+Bilaspur,Sambalpur,200.17237136551938
+Secunderabad,Hyderabad,9.048827713819188
+Shivpuri,Morena,124.01665533938662
+Pimpri-Chinchwad,Ahmednagar,110.42259318556924
+Tadepalligudem,Kakinada,79.36328247814028
+Parbhani,Nanded,56.208538865033496
+Raichur,Kurnool,83.51488966362727
+Barasat,South Dumdum,14.730566154396529
+Naihati,Agartala,310.80502279902134
+Karnal,Haridwar,116.86644804254595
+Arrah,Gaya,95.81080473255707
+Dharmavaram,Hindupur,71.17750714986913
+Murwara,Rewa,148.6749606334611
+Siwan,Motihari,73.2000951368384
+Pune,Panvel,94.145922186567
+Pallavaram,Tirupati,108.07695913177105
+Kalyan-Dombivli,Nashik,109.35780214169492
+Ludhiana,Jalandhar,53.26895094581426
+Ambattur,Avadi,6.256439759643946
+Kakinada,Tadepalligudem,79.36328247814028
+Jamshedpur,Kharagpur,127.79961280789281
+Pallavaram,Ambattur,16.335089443307922
+Arrah,Buxar,68.19631135970425
+Amravati,Hinganghat,117.62565249129217
+Bally,Kharagpur,110.30479217313378
+Vijayawada,Guntur,30.30119872365417
+Muzaffarnagar,Dehradun,101.06438469740215
+Sagar,Shivpuri,207.67995125341923
+Maheshtala,South Dumdum,19.245437885669055
+Aurangabad,Beed,109.18984573515463
+Bokaro,Kulti,71.5834323923603
+Kamarhati,Bally,3.743988257486517
+Ajmer,Jodhpur,162.48956551039382
+New Delhi,Bhalswa Jahangir Pur,14.209790284276359
+Bhatpara,Naihati,2.4485195315418484
+Chapra,Danapur,36.292496443796466
+Bengaluru,Hindupur,95.27590434584043
+Kurnool,Raichur,83.51488966362727
+Panihati,Madhyamgram,8.281810716747787
+Noida,New Delhi,11.894988662831226
+Hapur,Meerut,28.42485929803292
+Raebareli,Satna,185.076394993341
+Jalandhar,Chandigarh,131.36452985262179
+Haldia,Uluberia,45.03529871149814
+Wardha,Achalpur,127.48912997602737
+Kavali,Kadapa,135.43408311756963
+Rohtak,Bhalswa Jahangir Pur,59.48822556650635
+Vijayawada,Tenali,30.74652974251577
+Bidhan Nagar,Baranagar,8.417450647367135
+Jodhpur,Bhilwara,191.47985721120298
+Guna,Jhansi,154.05084275873824
+Saharsa,Darbhanga,77.01933500663137
+Ujjain,Indore,50.63165727380648
+Sonipat,Karnal,77.45774685356676
+South Dumdum,Maheshtala,19.245437885669055
+Jamalpur,Bihar Sharif,99.42339766178394
+Shivamogga,Gadag-Betageri,165.06650346993445
+Chapra,Hajipur,49.25924958996556
+Thane,Mira-Bhayandar,16.46406736373709
+Dewas,Burhanpur,184.14049198759858
+Bhalswa Jahangir Pur,Karawal Nagar,11.083671680650063
+Hapur,Ghaziabad,35.351701602350744
+Guntakal,Dharmavaram,90.03733902782628
+Chandigarh,Srinagar,415.69082775236626
+Gudivada,Guntur,60.12228837480797
+Lucknow,Farrukhabad,148.19692881817042
+Unnao,Fatehpur,75.55635537962296
+Indore,Dewas,34.084937992437034
+Udgir,Latur,58.82416709160346
+Etawah,Orai,98.17246544999361
+Gopalpur,Barasat,46.709377055453615
+Jalandhar,Patiala,133.83138360321493
+Bulandshahr,Faridabad,53.02285080782774
+Sultan Pur Majra,Kirari Suleman Nagar,0.4598047795189919
+Malegaon,Dhule,45.10389914234177
+Kavali,Tirupati,154.73345171210516
+Buxar,Varanasi,100.82065938923338
+Bhilai,Bilaspur,126.12575192014256
+Yamunanagar,Shimla,108.46308798437448
+Buxar,Mau,59.621663060314596
+Firozabad,Aligarh,88.94199814677091
+Kanpur,Unnao,19.27273526197474
+Srikakulam,Kakinada,228.8785306637913
+Akola,Yavatmal,121.6947385752699
+Jalna,Bhusawal,134.98056822255595
+Jhansi,Bhind,125.98106363127337
+Jabalpur,Murwara,59.035053195670784
+Ghaziabad,New Delhi,21.524618234357394
+Mysore,Tiruppur,153.03543178667488
+Madhyamgram,Naihati,21.34968755176437
+Meerut,Karawal Nagar,50.78672350403127
+Ulhasnagar,Badlapur,14.104392588199952
+Guwahati,Raiganj,367.8376096324282
+Jehanabad,Chapra,68.69870062611965
+Maheshtala,Howrah,11.572974908532467
+Thoothukudi,Karaikudi,156.92575027162755
+Alwar,Khora,106.88395495885614
+Fatehpur,Kanpur,74.32390985659656
+Tiruchirappalli,Karaikudi,80.05334063569832
+Gwalior,Jhansi,93.56756872313831
+Thane,Bhiwandi,14.606044817124136
+Nadiad,Gandhinagar,63.0466274519435
+Panvel,Mumbai,26.455514205049703
+Gurgaon,Faridabad,27.535018610222423
+Anand,Surendranagar Dudhrej,127.93145892053786
+Mahesana,Pali,258.93874973011964
+Ulhasnagar,Nashik,109.38703897917506
+Anantapur,Hindupur,95.24287664201928
+Vadodara,Anand,38.27949616274009
+Shahjahanpur,Moradabad,153.32527516869095
+Shivamogga,Hubli–Dharwad,172.9386516478181
+Gaya,Arrah,95.81080473255707
+Aligarh,Agra,78.93626396210152
+Kamarhati,Panihati,2.3777017203198683
+Bhilwara,Jaipur,210.69835730519657
+Varanasi,Sasaram,110.30926227369409
+Hugli-Chuchura,Gopalpur,30.667231765012428
+Mathura,Alwar,102.5201155060679
+Bhusawal,Burhanpur,55.754466803054434
+Mumbai,Vasai-Virar,44.54757884487079
+Sasaram,Singrauli,161.0652583547804
+Belgaum,Ichalkaranji,94.56991532543886
+Karawal Nagar,New Delhi,14.078948079040822
+New Delhi,Gurgaon,24.84184467869004
+Thanjavur,Ozhukarai,144.71027428565114
+Yamunanagar,Dehradun,74.98562898563155
+Malda,Kishanganj,122.69790258370254
+Panipat,Rohtak,66.98372612241441
+Durg,Bhilai,10.602817463911583
+Bidhan Nagar,Maheshtala,19.283815025812096
+Madhyamgram,South Dumdum,11.246138345499212
+Puducherry,Thanjavur,145.0555546054773
+Tadepalligudem,Rajahmundry,35.01434345508982
+Baranagar,Howrah,7.864205263528555
+Ludhiana,Jammu,222.7120054787472
+Darbhanga,Patna,99.61197302589498
+Mirzapur,Singrauli,105.42457907343196
+Malda,Siliguri,190.9865799388326
+Korba,Raipur,163.86407804881887
+Erode,Tiruchirappalli,123.95127805765476
+Ahmednagar,Aurangabad,108.34412058387133
+Ozhukarai,Puducherry,4.088611275935203
+Khandwa,Dewas,130.22127958791495
+Panihati,Hugli-Chuchura,23.440765368860266
+Sri Ganganagar,Sirsa,117.9222058454804
+Kishanganj,Katihar,72.90879642728612
+Bidhan Nagar,Kamarhati,11.091435711083198
+Dhanbad,Jamshedpur,114.79706990290121
+Jhansi,Guna,154.05084275873824
+Kochi,Kottayam,46.968078011601655
+Nadiad,Surat,165.13734821482532
+Muzaffarpur,Patna,64.00091640816437
+Kulti,Bardhaman,117.52400038448317
+Dindigul,Madurai,50.76066162143289
+Gurgaon,Nangloi Jat,25.544217278544252
+Durgapur,Bokaro,119.64826715490922
+Tirupati,Tiruvottiyur,108.54663906833599
+Kamarhati,Baranagar,3.1826634952912642
+Bhalswa Jahangir Pur,Kirari Suleman Nagar,10.604729081931982
+Firozabad,Etawah,73.75962755195083
+Beed,Latur,106.78990910544488
+Hapur,Noida,47.936393986977016
+Bhiwandi,Vasai-Virar,33.663253332449784
+Thane,Navi Mumbai,20.335362019293097
+Guntur,Amaravati,24.881245569991627
+Bhatpara,Barasat,18.157309951757867
+Bulandshahr,Hapur,36.7441443552239
+Jamalpur,Begusarai,39.49945070896958
+Rourkela,Mango,151.30989530931512
+Khandwa,Achalpur,135.18988114671865
+Katihar,Kishanganj,72.90879642728612
+Rajahmundry,Machilipatnam,116.69248372380278
+Rampur,Hapur,119.579142492216
+Durgapur,Asansol,36.31665200793962
+Raiganj,Siliguri,125.08860418972016
+Vijayawada,Khammam,95.49326331185479
+Kollam,Thoothukudi,168.48262913650342
+Bokaro,Durgapur,119.64826715490922
+Kochi,Thrissur,66.5708625640443
+Tirupati,Kavali,154.73345171210516
+Guwahati,Agartala,264.36366899607833
+Kalyan-Dombivli,Ambarnath,6.171626552947294
+Delhi,Gurgaon,26.053546865236825
+Hospet,Guntakal,106.69367883970409
+Bidhan Nagar,Kolkata,5.318623260830901
+Junagadh,Rajkot,92.77458954739616
+Karnal,Yamunanagar,57.45466862778352
+Bally,Baranagar,3.2733328087111158
+Jalna,Beed,95.5508128525009
+Gandhinagar,Mahesana,49.072330668087204
+Gondia,Bilaspur,213.68896415109754
+Mango,Ranchi,108.28646496935274
+Puducherry,Chennai,139.5863606038726
+Serampore,Bardhaman,72.30946231974532
+Saharsa,Munger,57.113042233504565
+Bhubaneswar,Cuttack,28.715022196534704
+Maheshtala,Uluberia,14.947544764511198
+Loni,Meerut,49.065752985025384
+Bhalswa Jahangir Pur,Sultan Pur Majra,10.147708165767229
+Kottayam,Tirunelveli,167.02300153376856
+Bhiwandi,Thane,14.606044817124136
+Serampore,Bally,11.11949266445603
+Panvel,Pune,94.145922186567
+Patiala,Shimla,113.7492575891416
+Tirupati,Nellore,108.37621222257944
+Achalpur,Amravati,45.42926152490772
+Dhule,Burhanpur,158.13738945794992
+Surendranagar Dudhrej,Mahesana,120.53141075875402
+Buxar,Sasaram,68.06537451615499
+Amravati,Wardha,89.75112023038203
+Chandrapur,Ramagundam,133.20478000715403
+Naihati,Panihati,22.822034100230404
+Bhopal,Indore,170.4229365610217
+Patna,Bihar Sharif,58.38236912329294
+Hinganghat,Achalpur,157.08907200755078
+Bettiah,Chapra,115.236125576074
+Shimla,Srinagar,400.0850536323734
+Siwan,Arrah,80.18534100045159
+Mango,Kulti,119.4112746103318
+Bidar,Latur,115.03436626690083
+Kalyan-Dombivli,Navi Mumbai,26.49314060645261
+Gadag-Betageri,Hospet,84.62998208493612
+Malegaon,Nandurbar,96.35421034518761
+Faridabad,Noida,16.599794355223285
+Karawal Nagar,Sonipat,38.48480422749305
+Etawah,Gwalior,105.07474986738968
+Shivamogga,Tumkur,178.2965303982088
+Kochi,Alappuzha,49.53741325104311
+New Delhi,Karawal Nagar,14.078948079040822
+Bhimavaram,Rajahmundry,59.11386198817628
+Bhatpara,Gopalpur,32.64209120881934
+South Dumdum,North Dumdum,5.189648308955963
+Purnia,Katihar,29.480855566807286
+Sambhal,Hapur,77.39094922267995
+Secunderabad,Karimnagar,129.54256887996507
+Ratlam,Udaipur,195.47054198565388
+Dhule,Nashik,143.13520645492176
+Davanagere,Guntakal,174.9496037630394
+Asansol,Deoghar,93.70095826270567
+Purnia,Bhagalpur,75.68781610984435
+Coimbatore,Dindigul,129.84970344771605
+Latur,Solapur,106.94325749596744
+Mirzapur,Rewa,145.24624106309605
+Darbhanga,Hajipur,87.1903901126348
+Morena,Bhind,78.56349074344557
+Serampore,Naihati,17.594580136765213
+Bharatpur,Agra,53.59008953833666
+Sangli-Miraj & Kupwad,Belgaum,112.57371412434705
+Asansol,Durgapur,36.31665200793962
+Chennai,Pallavaram,18.696186495410775
+Bulandshahr,Greater Noida,33.948797309519406
+Karnal,Saharanpur,61.96912093643339
+Machilipatnam,Bhimavaram,58.97825508354556
+Kollam,Thiruvananthapuram,54.22890998701083
+Sonipat,Kirari Suleman Nagar,32.862871493220766
+Faridabad,Delhi,22.33788191290454
+Hugli-Chuchura,Naihati,3.2680349583175685
+Saharanpur,Panipat,84.86773171157546
+Amroha,Sambhal,36.960240936660476
+Rajahmundry,Bhimavaram,59.11386198817628
+Kharagpur,Bhubaneswar,275.8673964360869
+Tenali,Narasaraopet,63.54432294908839
+Kishanganj,Purnia,58.60576415792189
+Dewas,Ujjain,36.17009058238722
+Gaya,Ranchi,157.93906174566052
+Vasai-Virar,Ulhasnagar,46.05641934148988
+Imphal,Aizawl,172.44051117532865
+Miryalaguda,Guntur,111.12792977792559
+Sambalpur,Rourkela,127.98294723773772
+Khammam,Vijayawada,95.49326331185479
+Belgaum,Sangli-Miraj & Kupwad,112.57371412434705
+Yamunanagar,Saharanpur,31.13589580112041
+Kozhikode,Mysore,151.117095280642
+Morvi,Jamnagar,87.16383107479709
+Deoghar,Munger,102.95066114297103
+Surat,Anand,150.66030669836127
+Narasaraopet,Miryalaguda,85.97199967117733
+Fatehpur,Raebareli,54.768017746852806
+Latur,Bidar,115.03436626690083
+Miryalaguda,Hyderabad,130.03519184715557
+Haldia,Rajpur Sonarpur,55.35869095327332
+Jalgaon,Khandwa,121.59781599198594
+Ujjain,Bhopal,166.11755808993522
+Baranagar,Barasat,14.369994158842472
+Nanded,Nizamabad,99.00055365240726
+Howrah,South Dumdum,7.974894246959548
+Sikar,Bikaner,186.0639990549383
+Mathura,Agra,48.76625893524041
+Kalaburagi,Udgir,122.62876727104249
+Bhopal,Guna,154.8594836366133
+Khammam,Warangal,99.63360817641349
+Anantapur,Adoni,110.69022124229113
+Berhampur,Visakhapatnam,239.94000054489882
+Barasat,Gopalpur,46.709377055453615
+Nagpur,Bhilai,238.50232779646947
+New Delhi,Ghaziabad,21.524618234357394
+Davanagere,Mangalore,212.38965972496618
+Bhatpara,Madhyamgram,19.34281320757954
+Badlapur,Nashik,109.26347205868981
+Akola,Khandwa,141.58622965439696
+Lucknow,Kanpur,75.84677176811778
+South Dumdum,Barasat,14.730566154396529
+Panihati,Baranagar,5.559746332228015
+Bihar Sharif,Gaya,71.36172510071026
+Mau,Mirzapur,132.96513831868205
+Pali,Bhilwara,138.51593700537282
+Dindigul,Karaikudi,95.18763617475206
+Yavatmal,Wardha,79.62935131800359
+Burhanpur,Bhusawal,55.754466803054434
+Bhilai,Durg,10.602817463911583
+Machilipatnam,Eluru,60.299442193382724
+Anand,Vadodara,38.27949616274009
+Kamarhati,Howrah,10.713415923055893
+Bhagalpur,Saharsa,80.729517602191
+Kharagpur,Maheshtala,97.22269331543583
+Kolkata,Haldia,63.67547275746051
+Veraval,Bhavnagar,207.53071421192095
+Solapur,Sangli-Miraj & Kupwad,167.99158395851396
+Durg,Korba,193.74415949584818
+Jamalpur,Munger,9.669230179822724
+Raichur,Kalaburagi,138.2999872652364
+Mahesana,Anand,129.04730562311497
+Gondia,Murwara,225.62129044626428
+Karaikudi,Thanjavur,88.78599800867008
+Thane,Vasai-Virar,35.306394517000754
+Mysore,Bengaluru,126.19728043129479
+Murwara,Jabalpur,59.035053195670784
+Shivpuri,Guna,92.88532158052583
+Bharatpur,Mathura,35.82921922326971
+Gopalpur,Imphal,578.5414814069796
+Bengaluru,Dharmavaram,161.95049564892113
+Bhilwara,Udaipur,128.45822798361542
+Danapur,Muzaffarpur,65.64688274805746
+Bhalswa Jahangir Pur,Rohtak,59.48822556650635
+Tumkur,Mysore,124.50224063446322
+Vijayanagaram,Kakinada,176.74130763521035
+Jodhpur,Bikaner,195.25706319896577
+Greater Noida,Ghaziabad,23.912719035930795
+Nangloi Jat,Delhi,17.90301959167039
+Durgapur,Dhanbad,94.45438777943518
+Coimbatore,Salem,148.1557900932171
+Etawah,Jhansi,153.9530721766736
+Kakinada,Eluru,125.81973269580574
+Chittoor,Tirupati,58.44663786082111
+Eluru,Amaravati,66.28565287330849
+Ahmedabad,Morvi,179.75926217068704
+Bhilwara,Pali,138.51593700537282
+Kota,Shivpuri,185.05416766383166
+Jamnagar,Surendranagar Dudhrej,171.25887346228717
+Rewa,Mirzapur,145.24624106309605
+Akola,Burhanpur,105.0186668225718
+Baranagar,Rajpur Sonarpur,22.841657659504943
+Shivpuri,Sagar,207.67995125341923
+Kamarhati,South Dumdum,7.191349632153683
+Muzaffarpur,Hajipur,51.167502115800055
+Sultan Pur Majra,Rohtak,52.27914686797229
+Pali,Udaipur,136.92910669417043
+Anand,Gandhinagar,80.32107390867225
+Nashik,Bhiwandi,108.92201275589765
+Bhatpara,Serampore,15.150104378615092
+Ghaziabad,Meerut,44.56825166652024
+Bareilly,Moradabad,82.19060459111834
+Narasaraopet,Amaravati,58.55479224364018
+Madhyamgram,Serampore,12.577450615035353
+Avadi,Tirupati,93.42571636666743
+Tadipatri,Kadapa,99.53725473424143
+Jalna,Jalgaon,133.50799507039426
+Bikaner,Sikar,186.0639990549383
+Kirari Suleman Nagar,Karawal Nagar,20.97326723519064
+Mira-Bhayandar,Bhiwandi,22.379351380547785
+Hugli-Chuchura,Panihati,23.440765368860266
+Raipur,Gondia,150.58588905489933
+Jhansi,Shivpuri,92.36533796903727
+Gurgaon,Khora,19.38035265649419
+Guntakal,Davanagere,174.9496037630394
+Rampur,Shahjahanpur,135.63341987277028
+Gorakhpur,Bettiah,109.16064673766226
+Meerut,Hapur,28.42485929803292
+Tiruvottiyur,Avadi,22.658783797168187
+Serampore,Kamarhati,9.571247035462958
+Kakinada,Srikakulam,228.8785306637913
+Saharsa,Bhagalpur,80.729517602191
+Guntur,Khammam,109.7230582047356
+Nandyal,Tadipatri,79.45980101223671
+Uluberia,Kharagpur,82.32029983496447
+Veraval,Rajkot,159.92479019419454
+Sikar,Alwar,146.65827162588687
+Hinganghat,Wardha,30.16143421651339
+Cuttack,Sambalpur,216.08744757885512
+Loni,Delhi,16.31354886977683
+Shahjahanpur,Etawah,150.96672724317224
+Bhind,Farrukhabad,120.91851983872056
+Suryapet,Amaravati,117.9574603161063
+Gondia,Hinganghat,172.8105922514705
+Barshi,Udgir,151.23740479603012
+Udaipur,Pali,136.92910669417043
+Bally,Kamarhati,3.743988257486517
+Karaikudi,Dindigul,95.18763617475206
+Sikar,Jaipur,102.61871528778121
+Karimnagar,Secunderabad,129.54256887996507
+Bhimavaram,Tadepalligudem,30.246708080349205
+Shimla,Patiala,113.7492575891416
+Bihar Sharif,Jamalpur,99.42339766178394
+Muzaffarpur,Danapur,65.64688274805746
+Pali,Ajmer,151.06691392954934
+Haldia,Kolkata,63.67547275746051
+Gwalior,Firozabad,106.99320295879464
+Rajahmundry,Tadepalligudem,35.01434345508982
+Amravati,Akola,83.35637783357687
+Kamarhati,Serampore,9.571247035462958
+Dhule,Bhusawal,105.19149960909222
+Navi Mumbai,Kalyan-Dombivli,26.49314060645261
+Ranchi,Dhanbad,122.3502346900337
+Durg,Raipur,36.838955445570214
+Sri Ganganagar,Jalandhar,225.34820579131085
+Ghaziabad,Loni,16.295678181212757
+Surendranagar Dudhrej,Morvi,91.6335845708682
+Surat,Bhavnagar,94.36954960068336
+Jammu,Shimla,282.70902891719595
+Rajkot,Veraval,159.92479019419454
+Gadag-Betageri,Bijapur,157.46748304638604
+Sambalpur,Berhampur,254.5515354700655
+Guntakal,Tadipatri,74.13457818170923
+Karnal,Patiala,93.41678747109783
+Maheshtala,Kolkata,14.07799660109069
+Aligarh,Sambhal,89.99005465399013
+Delhi,Loni,16.31354886977683
+Amritsar,Srinagar,272.50598215032545
+Rajpur Sonarpur,Haldia,55.35869095327332
+Satna,Murwara,132.09792453987518
+Bhimavaram,Eluru,48.51458841055762
+Jamalpur,Bhagalpur,50.581509783171036
+Tumkur,Bengaluru,66.6807660481101
+Meerut,Ghaziabad,44.56825166652024
+Kamarhati,Bidhan Nagar,11.091435711083198
+Agra,Bharatpur,53.59008953833666
+Buxar,Arrah,68.19631135970425
+Yamunanagar,Chandigarh,84.13446240234681
+Gudivada,Tadepalligudem,71.373743795702
+Ajmer,Sikar,139.57355063933753
+Tadipatri,Guntakal,74.13457818170923
+Naihati,Hugli-Chuchura,3.2680349583175685
+Panvel,Pimpri-Chinchwad,83.57032192405069
+Dewas,Khandwa,130.22127958791495
+Muzaffarnagar,Karnal,72.39805591687792
+Salem,Bengaluru,159.7297186535511
+Katihar,Siliguri,156.26055863947272
+Nagpur,Chandrapur,135.3008211328274
+Bilaspur,Murwara,236.79707115967253
+Ambattur,Puducherry,138.84990277193592
+Nandyal,Anantapur,129.8464260678815
+Proddatur,Kavali,156.1550113624031
+Ahmedabad,Vadodara,103.0275127121857
+Alwar,Jaipur,107.21170536453877
+Panihati,Bally,5.409040815727035
+Munger,Begusarai,33.92765333797102
+Sambhal,Bareilly,89.27878883574031
+Gadag-Betageri,Belgaum,128.919006381118
+Chandrapur,Nagpur,135.3008211328274
+Jalgaon,Burhanpur,76.58428649683368
+Bathinda,Sirsa,77.75627528635827
+Loni,Ghaziabad,16.295678181212757
+Nadiad,Ahmedabad,47.34407750730617
+Raebareli,Unnao,83.08134942100219
+Ozhukarai,Vellore,130.55978362717312
+Panipat,Bhalswa Jahangir Pur,74.91544015859031
+Howrah,Bally,7.858755393736518
+Solapur,Bijapur,95.61542325253822
+Jammu,Jalandhar,169.71585351356165
+Gwalior,Bhind,72.19673656901
+Bengaluru,Madanapalle,117.03422348949707
+Thiruvananthapuram,Tirunelveli,92.58622932843757
+Sirsa,Sri Ganganagar,117.9222058454804
+Delhi,Ghaziabad,19.705870839229135
+Navi Mumbai,Mumbai,16.22521418968108
+Prayagraj,Fatehpur,118.38286311919671
+Bilaspur,Gondia,213.68896415109754
+Dhule,Jalgaon,83.70262151054064
+Hapur,Moradabad,98.16620898671292
+Gondia,Wardha,183.20332881314337
+Bikaner,Jodhpur,195.25706319896577
+Tadipatri,Hindupur,133.97381270089747
+Morvi,Gandhidham,77.28621376883889
+Tirupati,Ambattur,98.05912738152811
+Amroha,Bareilly,111.39505201793335
+Sagar,Guna,167.85533412884845
+Panchkula,Shimla,54.11250960995895
+Barshi,Beed,84.32312005061492
+Ranchi,Rourkela,131.75049391403326
+Thrissur,Kochi,66.5708625640443
+Chandigarh,Ambala,41.14212285848684
+Satara,Pimpri-Chinchwad,105.65949641764769
+Bardhaman,Gopalpur,70.20184771693057
+New Delhi,Sultan Pur Majra,16.559343383331576
+Tirupati,Chittoor,58.44663786082111
+Uluberia,Bally,30.958092773167433
+Rajkot,Bhavnagar,153.1361448766658
+Cuttack,Jamshedpur,255.5879431264921
+Kharagpur,Cuttack,256.15890287989544
+Latur,Udgir,58.82416709160346
+Ichalkaranji,Bijapur,132.80993780152897
+Bidar,Hyderabad,118.23331408069319
+Pallavaram,Vellore,110.3150019489578
+Haridwar,Muzaffarnagar,68.18973115551722
+Delhi,Nangloi Jat,17.90301959167039
+Karimnagar,Chandrapur,168.98432089554294
+Thiruvananthapuram,Thoothukudi,136.46981420692526
+Cuttack,Rourkela,213.54152933909066
+Indore,Ujjain,50.63165727380648
+Ujjain,Khandwa,160.75935614724102
+Raichur,Nandyal,143.20783608781508
+Madhyamgram,Baranagar,10.577714328173982
+Tadipatri,Proddatur,60.023157300597866
+Kavali,Proddatur,156.1550113624031
+Madhyamgram,Panihati,8.281810716747787
+Vasai-Virar,Mumbai,44.54757884487079
+Sonipat,Nangloi Jat,34.37662769737695
+Davanagere,Hospet,102.3446474885386
+Suryapet,Warangal,92.05582248135923
+Hinganghat,Gondia,172.8105922514705
+Baranagar,South Dumdum,4.539704431476659
+Ahmedabad,Anand,64.84717989990791
+Ghaziabad,Noida,14.7958637297449
+Murwara,Satna,132.09792453987518
+Bijapur,Solapur,95.61542325253822
+Bally,South Dumdum,7.596333432063451
+Danapur,Patna,10.122021970298823
+Aligarh,Bharatpur,94.5559380170458
+Ambarnath,Navi Mumbai,27.310114641854007
+Pimpri-Chinchwad,Ulhasnagar,95.76350996641285
+Jalgaon,Jalna,133.50799507039426
+Sultan Pur Majra,Sonipat,32.781938873529626
+Thanjavur,Madurai,146.90232337600463
+Kulti,Mango,119.4112746103318
+Naihati,Serampore,17.594580136765213
+Bahraich,Shahjahanpur,169.1826175150915
+Bhavnagar,Veraval,207.53071421192095
+Bokaro,Asansol,85.5497855705143
+Rohtak,Panipat,66.98372612241441
+Maheshtala,Rajpur Sonarpur,19.335499960066397
+Bagaha,Chapra,163.2681981171279
+Singrauli,Prayagraj,160.20182037169644
+Puducherry,Ozhukarai,4.088611275935203
+Ulhasnagar,Thane,18.83874417985595
+Kirari Suleman Nagar,Gurgaon,26.997952923429903
+Saharsa,Siliguri,204.44378450000306
+Moradabad,Rampur,22.07300535627156
+Purnia,Kishanganj,58.60576415792189
+Shivamogga,Mangalore,141.66078253014246
+Baharampur,Hugli-Chuchura,134.19539985580758
+Vellore,Tirupati,85.93218524923228
+Akola,Amravati,83.35637783357687
+Morvi,Surendranagar Dudhrej,91.6335845708682
+Panchkula,Chandigarh,9.150160229950027
+Murwara,Gondia,225.62129044626428
+Veraval,Junagadh,68.13340653957118
+Karawal Nagar,Loni,2.7343312707630134
+Malda,Purnia,108.39608464944703
+Indore,Khandwa,112.15429152344394
+Bhilwara,Jodhpur,191.47985721120298
+Mira-Bhayandar,Kalyan-Dombivli,30.37527487222332
+Cuttack,Kharagpur,256.15890287989544
+Tadipatri,Nandyal,79.45980101223671
+Jaunpur,Singrauli,169.9117083405292
+Akola,Achalpur,81.40941401579877
+Bidar,Kalaburagi,98.11949655155784
+Serampore,Panihati,7.347069620387121
+Khandwa,Jalgaon,121.59781599198594
+Panvel,Badlapur,23.26958317316173
+Farrukhabad,Kanpur,128.33109335077756
+Dhule,Malegaon,45.10389914234177
+Anand,Ahmedabad,64.84717989990791
+Tiruchirappalli,Thanjavur,47.30438066866565
+Sri Ganganagar,Ludhiana,218.7137202692613
+Gaya,Dehri,85.62859371822913
+Muzaffarnagar,Panipat,71.4707921184931
+Bhagalpur,Munger,55.71421133659057
+Munger,Bihar Sharif,97.38323472363788
+Chennai,Ozhukarai,139.36757638091683
+Gandhidham,Rajkot,109.60933000657762
+Kirari Suleman Nagar,Delhi,18.821902494459934
+Jalandhar,Amritsar,76.3614252269585
+Tirupati,Vellore,85.93218524923228
+Ramagundam,Suryapet,181.08501194429786
+Ghaziabad,Greater Noida,23.912719035930795
+Burhanpur,Jalgaon,76.58428649683368
+Orai,Gwalior,131.6312364806552
+Agra,Bhind,102.26987848128829
+Kollam,Nagarcoil,120.15756110855911
+Ahmednagar,Pune,111.08460201612088
+Moradabad,Bareilly,82.19060459111834
+Ludhiana,Bathinda,114.53929177390262
+Bhiwani,Nangloi Jat,91.95985060474314
+Siwan,Bagaha,105.20992237143629
+Sambhal,Bulandshahr,71.08951694147387
+Bagaha,Motihari,99.49341680522522
+Guna,Gwalior,193.90850758856755
+Gurgaon,Sultan Pur Majra,27.196235238225622
+Anantapur,Proddatur,102.573697922762
+Pallavaram,Ozhukarai,122.53524538874163
+Patiala,Chandigarh,59.546274844449215
+Sonipat,Sultan Pur Majra,32.781938873529626
+Narasaraopet,Vijayawada,68.18109279220738
+Patna,Hajipur,13.066841865901178
+Ambarnath,Pimpri-Chinchwad,92.21892831260429
+Baranagar,Kamarhati,3.1826634952912642
+Gaya,Bihar Sharif,71.36172510071026
+Solapur,Latur,106.94325749596744
+Jehanabad,Gaya,51.48797416129443
+Proddatur,Nandyal,81.5193624893297
+Barasat,Hugli-Chuchura,22.038659818397523
+Thoothukudi,Madurai,124.52898167670027
+Jodhpur,Sikar,258.39929201313
+Coimbatore,Kochi,141.20309892385404
+Bellary,Anantapur,86.90357698621752
+Mahesana,Surendranagar Dudhrej,120.53141075875402
+Ghaziabad,Delhi,19.705870839229135
+Mau,Varanasi,88.20192335502149
+Ajmer,Jaipur,128.14566946481344
+Jhansi,Etawah,153.9530721766736
+Khandwa,Indore,112.15429152344394
+Bikaner,Pali,249.82472430364496
+Sambalpur,Cuttack,216.08744757885512
+Ambattur,Pallavaram,16.335089443307922
+North Dumdum,Kolkata,10.784766424425873
+Erode,Dindigul,113.07909620123526
+Gopalpur,Agartala,290.07412628976834
+Hindupur,Bengaluru,95.27590434584043
+Amaravati,Eluru,66.28565287330849
+Pune,Badlapur,93.74667359171036
+Mau,Bagaha,141.71468347971307
+Bikaner,Sri Ganganagar,218.73539169503943
+Gaya,Patna,94.70944233905814
+Chennai,Avadi,19.490535936370165
+Kishanganj,Siliguri,83.56001221220279
+Chapra,Siwan,60.74509094990279
+Muzaffarnagar,Saharanpur,55.613396074494446
+Ramagundam,Warangal,89.28788673875005
+Bulandshahr,Rampur,120.49982513493268
+Gwalior,Etawah,105.07474986738968
+Kottayam,Kozhikode,201.19197928248624
+Hubli–Dharwad,Ichalkaranji,156.82077076440785
+Tumkur,Dharmavaram,138.45220715173696
+Surat,Vadodara,127.30825046117108
+Achalpur,Wardha,127.48912997602737
+Madhyamgram,Kamarhati,8.880637110463615
+Bijapur,Barshi,156.14467975048476
+Faridabad,Khora,11.753091719735
+Panipat,Karnal,33.24254385523035
+Baranagar,North Dumdum,5.274629015674208
+Ulhasnagar,Mira-Bhayandar,32.44004909038686
+Gudivada,Bhimavaram,58.20268197774683
+Gopalpur,Serampore,47.77660978143442
+Malegaon,Aurangabad,109.57063048007225
+Chittoor,Vellore,33.5118822887131
+Gandhidham,Veraval,241.83287788651432
+Visakhapatnam,Srikakulam,93.13189516008866
+Jabalpur,Nagpur,240.86531432952216
+Guntakal,Kurnool,102.66340334301763
+Gudivada,Kakinada,147.32845304803067
+Aligarh,Firozabad,88.94199814677091
+Imphal,Guwahati,267.316057955279
+Ramagundam,Nizamabad,145.7964621829982
+Yamunanagar,Muzaffarnagar,82.58415588444726
+Shahjahanpur,Lucknow,153.83237901060446
+Sasaram,Varanasi,110.30926227369409
+Tiruvottiyur,Vellore,129.33885912588045
+Yamunanagar,Panchkula,75.41691070870067
+Kozhikode,Coimbatore,131.60614383711788
+Mysore,Mangalore,206.2179342373517
+Loni,New Delhi,16.647314968846356
+Patiala,Sirsa,159.0629842931439
+Muzaffarpur,Darbhanga,51.12409628597445
+Durgapur,Bardhaman,66.28077053646801
+Prayagraj,Mirzapur,79.47618391272447
+Dehradun,Muzaffarnagar,101.06438469740215
+Bulandshahr,Moradabad,102.05227428771006
+Kadapa,Kavali,135.43408311756963
+Dhule,Aurangabad,127.06762741132802
+Unnao,Orai,119.84034407076068
+Faridabad,New Delhi,23.51543712524717
+Bhiwandi,Mumbai,31.328134779188506
+Visakhapatnam,Vijayanagaram,48.44509627767408
+Junagadh,Jamnagar,112.72352315335085
+Khandwa,Ratlam,215.6698843957294
+Jamalpur,Saharsa,65.2681316075339
+Kolhapur,Sangli-Miraj & Kupwad,40.03652268276875
+Madurai,Dindigul,50.76066162143289
+Bhavnagar,Rajkot,153.1361448766658
+Ratlam,Indore,108.11911010980187
+Jaipur,Bharatpur,167.82722363629452
+Greater Noida,Delhi,31.471079863764363
+Noida,Greater Noida,21.638814053877727
+Bharatpur,Jaipur,167.82722363629452
+Nangloi Jat,Rohtak,52.78039380184127
+Aurangabad,Jalgaon,127.62616175366108
+Buxar,Gorakhpur,145.6438990407625
+Jamnagar,Veraval,175.43859499413793
+Uluberia,Kolkata,28.82304106705593
+Karimnagar,Ramagundam,51.37419060856225
+Bhubaneswar,Jamshedpur,282.7387630691908
+Unnao,Lucknow,56.576228909238054
+Kakinada,Rajahmundry,50.62791457660083
+Varanasi,Mau,88.20192335502149
+Yavatmal,Chandrapur,133.1384065711916
+Nashik,Nandurbar,159.9469021377175
+Rewa,Fatehpur,162.59345436002295
+Solapur,Barshi,66.38167185585844
+Bidhan Nagar,Rajpur Sonarpur,15.477347148590827
+Haridwar,Dehradun,46.30671002898456
+Singrauli,Mirzapur,105.42457907343196
+Coimbatore,Tiruppur,42.92988436658358
+Tiruppur,Tiruchirappalli,153.0144774801334
+Arrah,Patna,48.098876899452925
+Latur,Barshi,93.15329161718152
+Shahjahanpur,Rampur,135.63341987277028
+Raiganj,Bhagalpur,119.75557780860383
+Mahesana,Ahmedabad,66.55742591336248
+Bellary,Gadag-Betageri,143.86608190687983
+Vellore,Pallavaram,110.3150019489578
+Miryalaguda,Suryapet,30.855386440677286
+Burhanpur,Dewas,184.14049198759858
+Serampore,Madhyamgram,12.577450615035353
+Gorakhpur,Buxar,145.6438990407625
+Bijapur,Kalaburagi,130.8596921068666
+Ranchi,Mango,108.28646496935274
+Secunderabad,Bidar,116.18170483598551
+Jabalpur,Sagar,144.87273347903187
+Kirari Suleman Nagar,Bhalswa Jahangir Pur,10.604729081931982
+Mangalore,Tumkur,249.96650429490592
+Kadapa,Tirupati,113.3553091945189
+Vadodara,Gandhinagar,117.10570213330502
+Khora,Gurgaon,19.38035265649419
+Thiruvananthapuram,Kottayam,127.12434546736058
+Ramagundam,Chandrapur,133.20478000715403
+Kochi,Kollam,121.52835501524565
+Bijapur,Belgaum,168.94936328274173
+Amravati,Achalpur,45.42926152490772
+Mangalore,Kozhikode,207.4604513328281
+Madanapalle,Vellore,98.23049859532354
+Durgapur,Baharampur,112.901943822458
+Jamshedpur,Ranchi,107.78248351972687
+Chandigarh,Ludhiana,90.391686973018
+Chapra,Muzaffarpur,76.19795716522299
+Siliguri,Guwahati,335.49529954494375
+Naihati,Barasat,19.87845796817109
+Nandurbar,Nashik,159.9469021377175
+Jehanabad,Bihar Sharif,53.62369796147455
+Kalyan-Dombivli,Ulhasnagar,2.296816274857753
+Hajipur,Jehanabad,57.88414149735674
+Vadodara,Mahesana,166.14825224477812
+Ozhukarai,Ambattur,138.23733215000644
+Naihati,Madhyamgram,21.34968755176437
+Tadipatri,Dharmavaram,63.324827639403445
+Secunderabad,Miryalaguda,131.7258668491745
+Jalandhar,Jammu,169.71585351356165
+Badlapur,Panvel,23.26958317316173
+Bhind,Gwalior,72.19673656901
+Aurangabad,Jalna,59.3933699680215
+Dehradun,Panchkula,119.10646933603253
+Panihati,Naihati,22.822034100230404
+Rewa,Jabalpur,205.97213568987905
+Sambhal,Rampur,50.250974904629736
+Faridabad,Alwar,117.19016354503518
+Surendranagar Dudhrej,Anand,127.93145892053786
+Bagaha,Bettiah,56.34514414963289
+Rajahmundry,Gudivada,106.36855940855345
+Amaravati,Miryalaguda,106.88965507664334
+Moradabad,Sambhal,35.669489179436184
+Vijayawada,Amaravati,10.949627338396914
+Dehradun,Saharanpur,62.88044940070293
+Hajipur,Chapra,49.25924958996556
+Kharagpur,Jamshedpur,127.79961280789281
+Rewa,Prayagraj,114.25906237669582
+Beed,Ahmednagar,108.72953686776619
+Amroha,Rampur,53.14267067634419
+Tirunelveli,Nagarcoil,69.8100775623904
+Nagarcoil,Tirunelveli,69.8100775623904
+Thrissur,Alappuzha,116.06952172963543
+Greater Noida,Hapur,38.92168299065306
+Raipur,Bhilai,26.251509928702802
+Sultan Pur Majra,Delhi,18.520745397211027
+Salem,Tiruppur,106.77401753086664
+Agartala,Aizawl,146.05462226534695
+Mahesana,Vadodara,166.14825224477812
+Suryapet,Narasaraopet,110.45043353096355
+Wardha,Chandrapur,113.7794485096995
+Loni,Bhalswa Jahangir Pur,11.441365253276613
+Ambattur,Tirupati,98.05912738152811
+Bijapur,Ichalkaranji,132.80993780152897
+Bhiwandi,Nashik,108.92201275589765
+Hapur,Greater Noida,38.92168299065306
+Jehanabad,Patna,45.08059948159605
+Kanpur,Raebareli,93.9578654403041
+Siliguri,Malda,190.9865799388326
+Sonipat,Bhiwani,89.93045930612024
+Haridwar,Yamunanagar,86.78245238413912
+Farrukhabad,Unnao,129.7652203411115
+Nizamabad,Secunderabad,143.51550100455964
+Greater Noida,Khora,32.06899790977133
+Salem,Thanjavur,144.28074746543317
+Hinganghat,Chandrapur,84.41556011352868
+Sonipat,Loni,36.651593281588134
+Jaipur,Ajmer,128.14566946481344
+Sasaram,Gaya,101.35121594354042
+Udaipur,Gandhinagar,183.6609944262495
+Baranagar,Kolkata,8.061632181730682
+Vijayawada,Miryalaguda,117.08165231648816
+Thrissur,Tiruppur,138.9792333882319
+Chapra,Bettiah,115.236125576074
+Avadi,Puducherry,136.815720085667
+Tiruppur,Coimbatore,42.92988436658358
+Motihari,Bettiah,44.41921715208591
+Yavatmal,Hinganghat,88.23892879382667
+Bhavnagar,Surendranagar Dudhrej,115.34785566647301
+Bathinda,Ludhiana,114.53929177390262
+Loni,Karawal Nagar,2.7343312707630134
+Amroha,Meerut,74.19047193174382
+Machilipatnam,Tenali,52.352265345915725
+Bettiah,Bagaha,56.34514414963289
+Malegaon,Jalgaon,117.2579283882254
+Hajipur,Bihar Sharif,63.26181364672556
+Etawah,Firozabad,73.75962755195083
+Berhampur,Srikakulam,146.9509770564193
+Sirsa,Rohtak,167.61933149638426
+Bhagalpur,Raiganj,119.75557780860383
+Bhatpara,Panihati,20.43087722557488
+Ozhukarai,Thanjavur,144.71027428565114
